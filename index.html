@@ -1,0 +1,583 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Royal Aura Interior | Luxury Interior Architecture & Turnkey Execution</title>
+    <meta name="description" content="Bespoke interior design, 3D visualization, false ceilings, media walls, and turnkey execution. Transform your home with Royal Aura Interior.">
+    
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        auraGold: '#D4AF37',
+                        auraGoldHover: '#F3E5AB',
+                        auraDark: '#0B0F17',
+                        auraCard: '#151C28',
+                        auraCardHover: '#1E2738',
+                        auraBorder: '#2A3447'
+                    },
+                    fontFamily: {
+                        serif: ['Playfair Display', 'Georgia', 'serif'],
+                        sans: ['Plus Jakarta Sans', 'Inter', 'sans-serif']
+                    }
+                }
+            }
+        }
+    </script>
+
+    <!-- Google Fonts & Lucide Icons -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,800;1,400&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <script src="https://unpkg.com/lucide@latest"></script>
+
+    <style>
+        .gold-gradient-text {
+            background: linear-gradient(135deg, #FFF099 0%, #D4AF37 50%, #997A15 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+        .gold-glow {
+            box-shadow: 0 0 25px rgba(212, 175, 55, 0.15);
+        }
+        .bg-radial-halo {
+            background: radial-gradient(circle at 50% 20%, rgba(212, 175, 55, 0.08) 0%, rgba(11, 15, 23, 0) 70%);
+        }
+    </style>
+</head>
+<body class="bg-auraDark text-slate-200 font-sans antialiased selection:bg-auraGold selection:text-auraDark bg-radial-halo">
+
+    <!-- WhatsApp Floating Action Button -->
+    <a href="https://wa.me/923166192130?text=Hello%20Royal%20Aura%20Interior%2C%20I%20would%20like%20to%20book%20a%20free%20design%20consultation." 
+       target="_blank" 
+       rel="noopener noreferrer"
+       class="fixed bottom-6 right-6 z-50 bg-emerald-500 hover:bg-emerald-600 text-white p-4 rounded-full shadow-2xl flex items-center justify-center transition-all hover:scale-110 gold-glow group"
+       aria-label="Chat on WhatsApp">
+        <i data-lucide="message-circle" class="w-7 h-7"></i>
+        <span class="max-w-0 overflow-hidden whitespace-nowrap group-hover:max-w-xs transition-all duration-300 ease-in-out text-xs font-semibold pl-0 group-hover:pl-2">Chat with Us</span>
+    </a>
+
+    <!-- Lightbox Modal -->
+    <div id="lightbox-modal" class="fixed inset-0 z-50 bg-black/95 backdrop-blur-xl hidden flex items-center justify-center p-4">
+        <button onclick="closeLightbox()" class="absolute top-6 right-6 text-slate-400 hover:text-white p-2 rounded-full bg-auraCard border border-auraBorder">
+            <i data-lucide="x" class="w-6 h-6"></i>
+        </button>
+        <div class="max-w-5xl max-h-[90vh] flex flex-col items-center">
+            <img id="lightbox-img" src="" alt="Portfolio Large Preview" class="max-h-[75vh] w-auto object-contain rounded-xl border border-auraBorder shadow-2xl">
+            <h3 id="lightbox-caption" class="font-serif text-2xl text-white mt-4 font-semibold text-center"></h3>
+            <span id="lightbox-sub" class="text-xs text-auraGold uppercase tracking-widest mt-1"></span>
+        </div>
+    </div>
+
+    <!-- Navigation Header -->
+    <header class="sticky top-0 z-40 bg-auraDark/90 backdrop-blur-md border-b border-auraBorder/50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between">
+            <a href="#" class="flex items-center space-x-3 group">
+                <div class="w-10 h-10 rounded-lg bg-gradient-to-tr from-auraGold to-yellow-200 flex items-center justify-center font-bold text-auraDark text-xl shadow-lg group-hover:scale-105 transition-transform">RA</div>
+                <div>
+                    <span class="font-serif text-xl font-bold tracking-wider gold-gradient-text block uppercase">Royal Aura</span>
+                    <span class="text-[9px] tracking-widest text-slate-400 uppercase block -mt-1 font-semibold">Interior & Execution</span>
+                </div>
+            </a>
+
+            <nav class="hidden md:flex space-x-8 text-xs uppercase tracking-widest font-semibold text-slate-300">
+                <a href="#services" class="hover:text-auraGold transition-colors">Services</a>
+                <a href="#portfolio" class="hover:text-auraGold transition-colors">Portfolio</a>
+                <a href="#transformation" class="hover:text-auraGold transition-colors">Transformation</a>
+                <a href="#calculator" class="hover:text-auraGold transition-colors">Estimator</a>
+                <a href="#contact-info" class="hover:text-auraGold transition-colors">Contact Us</a>
+            </nav>
+
+            <a href="https://wa.me/923166192130?text=Hello%20Royal%20Aura%20Interior%2C%20I%20would%20like%20to%20book%20a%20site%20visit." target="_blank" class="hidden sm:inline-flex items-center space-x-2 px-5 py-2.5 rounded-full border border-auraGold/60 text-auraGold hover:bg-auraGold hover:text-auraDark font-semibold text-xs uppercase tracking-wider transition-all gold-glow">
+                <i data-lucide="phone" class="w-4 h-4"></i>
+                <span>+92 316 6192130</span>
+            </a>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="relative py-24 md:py-32 overflow-hidden border-b border-auraBorder/30">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <div class="max-w-3xl">
+                <div class="inline-flex items-center space-x-2 px-3.5 py-1.5 rounded-full bg-auraGold/10 border border-auraGold/30 text-auraGold text-xs font-semibold uppercase tracking-wider mb-6">
+                    <i data-lucide="sparkles" class="w-3.5 h-3.5"></i>
+                    <span>Bespoke Interior Architecture</span>
+                </div>
+                <h1 class="font-serif text-4xl sm:text-6xl font-normal text-white leading-tight mb-6">
+                    Redefining Spaces with <span class="gold-gradient-text italic font-semibold">Royal Precision</span> & Elegance.
+                </h1>
+                <p class="text-base sm:text-lg text-slate-400 mb-8 leading-relaxed font-light max-w-2xl">
+                    From 3D concept visualization to flawless physical execution — zero contractor delays, transparent budgets, and architectural perfection for modern homes and commercial spaces.
+                </p>
+                <div class="flex flex-col sm:flex-row gap-4">
+                    <a href="#calculator" class="px-8 py-4 rounded-xl bg-auraGold text-auraDark font-bold text-center hover:bg-yellow-400 transition-all shadow-xl flex items-center justify-center space-x-2 text-sm uppercase tracking-wider">
+                        <i data-lucide="calculator" class="w-4 h-4"></i>
+                        <span>Calculate Project Cost</span>
+                    </a>
+                    <a href="tel:+923166192130" class="px-8 py-4 rounded-xl bg-auraCard border border-auraBorder text-slate-200 font-semibold text-center hover:border-auraGold/50 transition-all flex items-center justify-center space-x-2 text-sm uppercase tracking-wider">
+                        <i data-lucide="phone-call" class="w-4 h-4 text-auraGold"></i>
+                        <span>Call +92 316 6192130</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Core Metrics / Trust Banner -->
+    <section class="py-12 bg-auraCard/40 border-b border-auraBorder/30 backdrop-blur-md">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-8 text-center">
+                <div>
+                    <div class="font-serif text-3xl md:text-4xl font-bold text-auraGold mb-1">150+</div>
+                    <div class="text-[10px] text-slate-400 uppercase tracking-widest font-semibold">Turnkey Projects Delivered</div>
+                </div>
+                <div>
+                    <div class="font-serif text-3xl md:text-4xl font-bold text-auraGold mb-1">100%</div>
+                    <div class="text-[10px] text-slate-400 uppercase tracking-widest font-semibold">In-House Master Craftsmen</div>
+                </div>
+                <div>
+                    <div class="font-serif text-3xl md:text-4xl font-bold text-auraGold mb-1">5.0 ★</div>
+                    <div class="text-[10px] text-slate-400 uppercase tracking-widest font-semibold">Google Client Rating</div>
+                </div>
+                <div>
+                    <div class="font-serif text-3xl md:text-4xl font-bold text-auraGold mb-1">3 Years</div>
+                    <div class="text-[10px] text-slate-400 uppercase tracking-widest font-semibold">Workmanship Guarantee</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="py-24 border-b border-auraBorder/30">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-2xl mx-auto mb-16">
+                <span class="text-xs font-semibold uppercase tracking-widest text-auraGold">Craftsmanship & Execution</span>
+                <h2 class="font-serif text-3xl md:text-4xl font-normal text-white mt-2">End-to-End Solutions</h2>
+                <div class="w-12 h-0.5 bg-auraGold mx-auto mt-4"></div>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <!-- Service 1 -->
+                <div class="p-8 rounded-2xl bg-auraCard border border-auraBorder hover:border-auraGold/40 transition-all hover:-translate-y-1 duration-300 group">
+                    <div class="w-14 h-14 rounded-xl bg-auraGold/10 text-auraGold flex items-center justify-center mb-6 group-hover:scale-110 transition-transform">
+                        <i data-lucide="layers" class="w-7 h-7"></i>
+                    </div>
+                    <h3 class="font-serif text-xl font-semibold text-white mb-3">Wall Treatments & Panels</h3>
+                    <p class="text-slate-400 text-sm leading-relaxed">High-gloss UV marble sheets, acoustic fluted WPC louvers, charcoal accent walling, and classical French mouldings.</p>
+                </div>
+
+                <!-- Service 2 -->
+                <div class="p-8 rounded-2xl bg-auraCard border border-auraBorder hover:border-auraGold/40 transition-all hover:-translate-y-1 duration-300 group">
+                    <div class="w-14 h-14 rounded-xl bg-auraGold/10 text-auraGold flex items-center justify-center mb-6 group-hover:scale-110 transition-transform">
+                        <i data-lucide="sun" class="w-7 h-7"></i>
+                    </div>
+                    <h3 class="font-serif text-xl font-semibold text-white mb-3">Architectural Ceilings & Lighting</h3>
+                    <p class="text-slate-400 text-sm leading-relaxed">Gypsum and POP false ceilings integrated with ambient COB strip profiles, drop-down coves, and magnetic light tracks.</p>
+                </div>
+
+                <!-- Service 3 -->
+                <div class="p-8 rounded-2xl bg-auraCard border border-auraBorder hover:border-auraGold/40 transition-all hover:-translate-y-1 duration-300 group">
+                    <div class="w-14 h-14 rounded-xl bg-auraGold/10 text-auraGold flex items-center justify-center mb-6 group-hover:scale-110 transition-transform">
+                        <i data-lucide="chef-hat" class="w-7 h-7"></i>
+                    </div>
+                    <h3 class="font-serif text-xl font-semibold text-white mb-3">Bespoke Kitchens & Joinery</h3>
+                    <p class="text-slate-400 text-sm leading-relaxed">Custom acrylic and tactile high-gloss modular kitchens, quartz worktops, TV units, and hidden storage wardrobes.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Portfolio Gallery Section -->
+    <section id="portfolio" class="py-24 border-b border-auraBorder/30">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-col md:flex-row justify-between items-start md:items-end mb-12 gap-6">
+                <div>
+                    <span class="text-xs font-semibold uppercase tracking-widest text-auraGold">Real Site Portfolio</span>
+                    <h2 class="font-serif text-3xl md:text-4xl font-normal text-white mt-1">Our Recent Projects</h2>
+                </div>
+
+                <!-- Filter Controls -->
+                <div class="flex flex-wrap gap-2 bg-auraCard p-1.5 rounded-xl border border-auraBorder">
+                    <button class="filter-btn active px-4 py-2 rounded-lg text-xs font-semibold uppercase tracking-wider bg-auraGold text-auraDark transition-all" data-filter="all">All Works</button>
+                    <button class="filter-btn px-4 py-2 rounded-lg text-xs font-semibold uppercase tracking-wider text-slate-400 hover:text-white transition-all" data-filter="residential">Residential</button>
+                    <button class="filter-btn px-4 py-2 rounded-lg text-xs font-semibold uppercase tracking-wider text-slate-400 hover:text-white transition-all" data-filter="mediawall">Media Walls</button>
+                    <button class="filter-btn px-4 py-2 rounded-lg text-xs font-semibold uppercase tracking-wider text-slate-400 hover:text-white transition-all" data-filter="kitchen">Kitchens</button>
+                    <button class="filter-btn px-4 py-2 rounded-lg text-xs font-semibold uppercase tracking-wider text-slate-400 hover:text-white transition-all" data-filter="ceiling">Ceilings & Walls</button>
+                </div>
+            </div>
+
+            <!-- Portfolio Grid -->
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8" id="portfolio-grid">
+                
+                <!-- Project 1 -->
+                <div class="portfolio-item mediawall residential overflow-hidden rounded-2xl bg-auraCard border border-auraBorder group cursor-pointer" onclick="openLightbox('image_0.png', 'Wood Grain & Louver Media Wall', 'Media Wall Project')">
+                    <div class="relative overflow-hidden h-72">
+                        <img src="image_0.png" alt="Wood Grain & Louver Media Wall" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+                        <div class="absolute inset-0 bg-gradient-to-t from-auraDark via-transparent to-transparent opacity-80"></div>
+                        <div class="absolute bottom-4 left-4 right-4 flex justify-between items-end">
+                            <div>
+                                <span class="text-[10px] text-auraGold uppercase tracking-widest font-semibold block">Media Wall</span>
+                                <h4 class="font-serif text-lg font-semibold text-white">Wood Grain Feature Wall</h4>
+                            </div>
+                            <div class="w-8 h-8 rounded-full bg-auraGold/20 text-auraGold flex items-center justify-center border border-auraGold/40 group-hover:bg-auraGold group-hover:text-auraDark transition-colors">
+                                <i data-lucide="maximize-2" class="w-4 h-4"></i>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 2 -->
+                <div class="portfolio-item ceiling residential overflow-hidden rounded-2xl bg-auraCard border border-auraBorder group cursor-pointer" onclick="openLightbox('image_1.png', 'Classical French Moulding & Fluted Wall', 'Ceiling & Wall Treatment')">
+                    <div class="relative overflow-hidden h-72">
+                        <img src="image_1.png" alt="French Moulding & Wall Fluting" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+                        <div class="absolute inset-0 bg-gradient-to-t from-auraDark via-transparent to-transparent opacity-80"></div>
+                        <div class="absolute bottom-4 left-4 right-4 flex justify-between items-end">
+                            <div>
+                                <span class="text-[10px] text-auraGold uppercase tracking-widest font-semibold block">Ceiling & Wall</span>
+                                <h4 class="font-serif text-lg font-semibold text-white">French Moulding & Fluted Accent</h4>
+                            </div>
+                            <div class="w-8 h-8 rounded-full bg-auraGold/20 text-auraGold flex items-center justify-center border border-auraGold/40 group-hover:bg-auraGold group-hover:text-auraDark transition-colors">
+                                <i data-lucide="maximize-2" class="w-4 h-4"></i>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 3 -->
+                <div class="portfolio-item residential ceiling overflow-hidden rounded-2xl bg-auraCard border border-auraBorder group cursor-pointer" onclick="openLightbox('image_2.png', 'Master Bedroom Tray Ceiling & Drapery', 'Residential')">
+                    <div class="relative overflow-hidden h-72">
+                        <img src="image_2.png" alt="Master Bedroom POP Ceiling" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+                        <div class="absolute inset-0 bg-gradient-to-t from-auraDark via-transparent to-transparent opacity-80"></div>
+                        <div class="absolute bottom-4 left-4 right-4 flex justify-between items-end">
+                            <div>
+                                <span class="text-[10px] text-auraGold uppercase tracking-widest font-semibold block">Residential</span>
+                                <h4 class="font-serif text-lg font-semibold text-white">Master Bedroom Tray Ceiling</h4>
+                            </div>
+                            <div class="w-8 h-8 rounded-full bg-auraGold/20 text-auraGold flex items-center justify-center border border-auraGold/40 group-hover:bg-auraGold group-hover:text-auraDark transition-colors">
+                                <i data-lucide="maximize-2" class="w-4 h-4"></i>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 4 -->
+                <div class="portfolio-item kitchen residential overflow-hidden rounded-2xl bg-auraCard border border-auraBorder group cursor-pointer" onclick="openLightbox('image_3.png', 'High-Gloss Slate Grey Modular Kitchen', 'Kitchen Design')">
+                    <div class="relative overflow-hidden h-72">
+                        <img src="image_3.png" alt="Slate Grey Modular Kitchen" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+                        <div class="absolute inset-0 bg-gradient-to-t from-auraDark via-transparent to-transparent opacity-80"></div>
+                        <div class="absolute bottom-4 left-4 right-4 flex justify-between items-end">
+                            <div>
+                                <span class="text-[10px] text-auraGold uppercase tracking-widest font-semibold block">Kitchen</span>
+                                <h4 class="font-serif text-lg font-semibold text-white">Slate Grey Modular Kitchen</h4>
+                            </div>
+                            <div class="w-8 h-8 rounded-full bg-auraGold/20 text-auraGold flex items-center justify-center border border-auraGold/40 group-hover:bg-auraGold group-hover:text-auraDark transition-colors">
+                                <i data-lucide="maximize-2" class="w-4 h-4"></i>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Showcase Item 5 -->
+                <div class="portfolio-item residential overflow-hidden rounded-2xl bg-auraCard border border-auraBorder group cursor-pointer" onclick="openLightbox('https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?auto=format&fit=crop&w=1200&q=80', 'Minimalist Open-Plan Villa Design', 'Residential Showcase')">
+                    <div class="relative overflow-hidden h-72">
+                        <img src="https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?auto=format&fit=crop&w=800&q=80" alt="Villa Interior" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+                        <div class="absolute inset-0 bg-gradient-to-t from-auraDark via-transparent to-transparent opacity-80"></div>
+                        <div class="absolute bottom-4 left-4 right-4 flex justify-between items-end">
+                            <div>
+                                <span class="text-[10px] text-auraGold uppercase tracking-widest font-semibold block">Residential</span>
+                                <h4 class="font-serif text-lg font-semibold text-white">Minimalist Villa Living Area</h4>
+                            </div>
+                            <div class="w-8 h-8 rounded-full bg-auraGold/20 text-auraGold flex items-center justify-center border border-auraGold/40 group-hover:bg-auraGold group-hover:text-auraDark transition-colors">
+                                <i data-lucide="maximize-2" class="w-4 h-4"></i>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Showcase Item 6 -->
+                <div class="portfolio-item ceiling overflow-hidden rounded-2xl bg-auraCard border border-auraBorder group cursor-pointer" onclick="openLightbox('https://images.unsplash.com/photo-1513694203232-719a280e022f?auto=format&fit=crop&w=1200&q=80', 'Architectural COB Profile Ceiling Light', 'Ceilings')">
+                    <div class="relative overflow-hidden h-72">
+                        <img src="https://images.unsplash.com/photo-1513694203232-719a280e022f?auto=format&fit=crop&w=800&q=80" alt="False Ceiling Profile" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+                        <div class="absolute inset-0 bg-gradient-to-t from-auraDark via-transparent to-transparent opacity-80"></div>
+                        <div class="absolute bottom-4 left-4 right-4 flex justify-between items-end">
+                            <div>
+                                <span class="text-[10px] text-auraGold uppercase tracking-widest font-semibold block">Ceilings</span>
+                                <h4 class="font-serif text-lg font-semibold text-white">Ambient Profile Lighting</h4>
+                            </div>
+                            <div class="w-8 h-8 rounded-full bg-auraGold/20 text-auraGold flex items-center justify-center border border-auraGold/40 group-hover:bg-auraGold group-hover:text-auraDark transition-colors">
+                                <i data-lucide="maximize-2" class="w-4 h-4"></i>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Visual Before / After Transformation Slider -->
+    <section id="transformation" class="py-24 border-b border-auraBorder/30">
+        <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-12">
+                <span class="text-xs font-semibold uppercase tracking-widest text-auraGold">Execution Quality</span>
+                <h2 class="font-serif text-3xl md:text-4xl font-normal text-white mt-2">Before & After Transformation</h2>
+                <p class="text-slate-400 text-sm mt-2">Drag the slider to see how we turn grey-structure site work into luxury interiors.</p>
+            </div>
+
+            <div class="relative h-[400px] sm:h-[500px] rounded-2xl overflow-hidden border border-auraBorder shadow-2xl select-none" id="ba-container">
+                <!-- After Image (Background) -->
+                <img src="image_0.png" alt="Finished Interior" class="absolute inset-0 w-full h-full object-cover">
+                <span class="absolute top-4 right-4 bg-auraDark/80 backdrop-blur-md text-auraGold px-3 py-1 rounded-full text-xs font-semibold border border-auraGold/30 uppercase tracking-widest">Completed Finish</span>
+
+                <!-- Before Image (Overlay) -->
+                <div class="absolute inset-y-0 left-0 w-1/2 overflow-hidden" id="ba-before-wrapper">
+                    <img src="https://images.unsplash.com/photo-1541888946425-d0fbb186a5b7?auto=format&fit=crop&w=1200&q=80" alt="Construction Site" class="absolute inset-y-0 left-0 h-full max-w-none object-cover" id="ba-before-img">
+                    <span class="absolute top-4 left-4 bg-auraDark/80 backdrop-blur-md text-slate-300 px-3 py-1 rounded-full text-xs font-semibold border border-auraBorder uppercase tracking-widest">Raw Construction</span>
+                </div>
+
+                <!-- Handle / Divider -->
+                <div class="absolute inset-y-0 w-1 bg-auraGold cursor-ew-resize flex items-center justify-center shadow-2xl" id="ba-handle" style="left: 50%;">
+                    <div class="w-8 h-8 rounded-full bg-auraGold text-auraDark flex items-center justify-center shadow-lg border border-white">
+                        <i data-lucide="chevrons-left-right" class="w-4 h-4"></i>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Project Cost Calculator -->
+    <section id="calculator" class="py-24 bg-auraCard/30 border-b border-auraBorder/30">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-12">
+                <span class="text-xs font-semibold uppercase tracking-widest text-auraGold">Instant Budget Estimator</span>
+                <h2 class="font-serif text-3xl md:text-4xl font-normal text-white mt-2">Project Cost Calculator</h2>
+                <p class="text-slate-400 text-sm mt-2">Select your parameters below to generate a ballpark estimate for your space.</p>
+            </div>
+
+            <div class="p-8 md:p-10 rounded-2xl bg-auraCard border border-auraBorder shadow-2xl">
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-8 mb-8">
+                    <div>
+                        <label class="block text-xs font-semibold text-slate-300 uppercase tracking-wider mb-3">Project Type</label>
+                        <select id="calc-space" class="w-full bg-auraDark border border-auraBorder rounded-xl p-3.5 text-slate-200 focus:outline-none focus:border-auraGold text-sm">
+                            <option value="residential">Residential Home / Apartment</option>
+                            <option value="commercial">Commercial Office / Showroom</option>
+                        </select>
+                    </div>
+
+                    <div>
+                        <label class="block text-xs font-semibold text-slate-300 uppercase tracking-wider mb-3">Finish & Material Grade</label>
+                        <select id="calc-grade" class="w-full bg-auraDark border border-auraBorder rounded-xl p-3.5 text-slate-200 focus:outline-none focus:border-auraGold text-sm">
+                            <option value="1200">Standard (Paint, Basic Ceilings & Lighting)</option>
+                            <option value="2000" selected>Premium (WPC Louvers, POP Ceiling & Profile Lights)</option>
+                            <option value="3200">Royal (Custom Joinery, UV Marble Sheets & SPC Planking)</option>
+                        </select>
+                    </div>
+
+                    <div class="md:col-span-2">
+                        <div class="flex justify-between items-center mb-3">
+                            <label class="text-xs font-semibold text-slate-300 uppercase tracking-wider">Covered Area (Square Feet)</label>
+                            <span id="area-val" class="text-auraGold font-bold font-serif text-lg">1,200 sq. ft.</span>
+                        </div>
+                        <input type="range" id="calc-area" min="200" max="10000" step="100" value="1200" class="w-full accent-auraGold cursor-pointer h-2 bg-auraDark rounded-lg">
+                    </div>
+                </div>
+
+                <div class="p-6 rounded-xl bg-auraDark border border-auraBorder flex flex-col sm:flex-row items-center justify-between gap-6">
+                    <div>
+                        <div class="text-[10px] text-slate-400 uppercase tracking-widest font-semibold">Estimated Budget</div>
+                        <div id="calc-result" class="text-3xl font-bold font-serif gold-gradient-text mt-1">PKR 2,400,000</div>
+                    </div>
+                    <button onclick="bookCalculatedQuote()" class="w-full sm:w-auto px-8 py-4 rounded-xl bg-auraGold text-auraDark font-bold hover:bg-yellow-400 transition-all text-xs uppercase tracking-wider shadow-lg">
+                        Lock Estimate on WhatsApp
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Dedicated Contact Info Section -->
+    <section id="contact-info" class="py-24 border-b border-auraBorder/30">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-2xl mx-auto mb-16">
+                <span class="text-xs font-semibold uppercase tracking-widest text-auraGold">Get In Touch</span>
+                <h2 class="font-serif text-3xl md:text-4xl font-normal text-white mt-2">Direct Contact Information</h2>
+                <div class="w-12 h-0.5 bg-auraGold mx-auto mt-4"></div>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <!-- Contact Card 1: Phone -->
+                <a href="tel:+923166192130" class="p-8 rounded-2xl bg-auraCard border border-auraBorder hover:border-auraGold/50 transition-all text-center group">
+                    <div class="w-14 h-14 rounded-full bg-auraGold/10 text-auraGold flex items-center justify-center mx-auto mb-4 group-hover:scale-110 transition-transform">
+                        <i data-lucide="phone" class="w-6 h-6"></i>
+                    </div>
+                    <h3 class="font-serif text-lg font-semibold text-white mb-2">Direct Phone Line</h3>
+                    <p class="text-slate-400 text-xs mb-4">Available 9 AM to 8 PM for site inquiries & consultations</p>
+                    <span class="text-auraGold font-semibold text-base block font-mono">+92 316 6192130</span>
+                </a>
+
+                <!-- Contact Card 2: WhatsApp -->
+                <a href="https://wa.me/923166192130?text=Hello%20Royal%20Aura%20Interior%2C%20I%20would%20like%20to%20discuss%20a%20new%20interior%20project." target="_blank" class="p-8 rounded-2xl bg-auraCard border border-auraBorder hover:border-emerald-500/50 transition-all text-center group">
+                    <div class="w-14 h-14 rounded-full bg-emerald-500/10 text-emerald-400 flex items-center justify-center mx-auto mb-4 group-hover:scale-110 transition-transform">
+                        <i data-lucide="message-square" class="w-6 h-6"></i>
+                    </div>
+                    <h3 class="font-serif text-lg font-semibold text-white mb-2">WhatsApp Direct</h3>
+                    <p class="text-slate-400 text-xs mb-4">Send floor plans, photos, or project details instantly</p>
+                    <span class="text-emerald-400 font-semibold text-base block font-mono">+92 316 6192130</span>
+                </a>
+
+                <!-- Contact Card 3: Consultation -->
+                <div class="p-8 rounded-2xl bg-auraCard border border-auraBorder text-center">
+                    <div class="w-14 h-14 rounded-full bg-auraGold/10 text-auraGold flex items-center justify-center mx-auto mb-4">
+                        <i data-lucide="map-pin" class="w-6 h-6"></i>
+                    </div>
+                    <h3 class="font-serif text-lg font-semibold text-white mb-2">Site Measurement Visits</h3>
+                    <p class="text-slate-400 text-xs mb-4">On-site technical evaluation with material catalog samples</p>
+                    <span class="text-slate-300 font-semibold text-xs uppercase tracking-wider block">Book via Call or WhatsApp</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer id="contact" class="bg-auraDark py-16 border-t border-auraBorder/50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-col md:flex-row justify-between items-center gap-8 border-b border-auraBorder/30 pb-12">
+                <div class="text-center md:text-left">
+                    <span class="font-serif text-2xl font-bold gold-gradient-text uppercase tracking-wider">Royal Aura Interior</span>
+                    <p class="text-slate-400 text-xs mt-2 max-w-md">Transforming residential and commercial properties with modern wall paneling, ceiling systems, and luxury execution.</p>
+                </div>
+                <div class="flex flex-col sm:flex-row items-center gap-4">
+                    <a href="tel:+923166192130" class="px-6 py-3 rounded-full border border-auraBorder text-slate-300 font-semibold text-xs uppercase tracking-wider hover:border-auraGold transition-all flex items-center space-x-2">
+                        <i data-lucide="phone" class="w-4 h-4 text-auraGold"></i>
+                        <span>Call +92 316 6192130</span>
+                    </a>
+                    <a href="https://wa.me/923166192130" target="_blank" class="px-6 py-3 rounded-full bg-auraGold text-auraDark font-bold text-xs uppercase tracking-wider hover:bg-yellow-400 transition-all flex items-center space-x-2">
+                        <i data-lucide="message-circle" class="w-4 h-4"></i>
+                        <span>WhatsApp Us</span>
+                    </a>
+                </div>
+            </div>
+            <div class="mt-8 text-center sm:text-left flex flex-col sm:flex-row justify-between items-center text-xs text-slate-500">
+                <div>&copy; <span id="year"></span> Royal Aura Interior. All rights reserved.</div>
+                <div class="mt-4 sm:mt-0 flex space-x-6">
+                    <span>Privacy Policy</span>
+                    <span>Terms of Service</span>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- JavaScript Core Logic -->
+    <script>
+        // Lucide Icons
+        lucide.createIcons();
+
+        // Footer Dynamic Year
+        document.getElementById('year').textContent = new Date().getFullYear();
+
+        // Lightbox Functions
+        function openLightbox(src, title, sub) {
+            document.getElementById('lightbox-img').src = src;
+            document.getElementById('lightbox-caption').textContent = title;
+            document.getElementById('lightbox-sub').textContent = sub;
+            document.getElementById('lightbox-modal').classList.remove('hidden');
+        }
+
+        function closeLightbox() {
+            document.getElementById('lightbox-modal').classList.add('hidden');
+        }
+
+        // Cost Calculator
+        const areaInput = document.getElementById('calc-area');
+        const gradeInput = document.getElementById('calc-grade');
+        const areaVal = document.getElementById('area-val');
+        const calcResult = document.getElementById('calc-result');
+
+        function updateCalculator() {
+            const sqft = parseInt(areaInput.value);
+            const rate = parseInt(gradeInput.value);
+            areaVal.textContent = `${sqft.toLocaleString()} sq. ft.`;
+            const totalCost = sqft * rate;
+            calcResult.textContent = `PKR ${totalCost.toLocaleString()}`;
+        }
+
+        areaInput.addEventListener('input', updateCalculator);
+        gradeInput.addEventListener('change', updateCalculator);
+
+        function bookCalculatedQuote() {
+            const sqft = areaInput.value;
+            const cost = calcResult.textContent;
+            const msg = encodeURIComponent(`Hello Royal Aura Interior, I checked your online calculator:\n- Space Area: ${sqft} sq ft\n- Estimated Budget: ${cost}\nI would like to schedule a site consultation.`);
+            window.open(`https://wa.me/923166192130?text=${msg}`, '_blank');
+        }
+
+        // Portfolio Category Filter
+        const filterBtns = document.querySelectorAll('.filter-btn');
+        const portfolioItems = document.querySelectorAll('.portfolio-item');
+
+        filterBtns.forEach(btn => {
+            btn.addEventListener('click', () => {
+                filterBtns.forEach(b => {
+                    b.classList.remove('bg-auraGold', 'text-auraDark');
+                    b.classList.add('text-slate-400');
+                });
+                btn.classList.add('bg-auraGold', 'text-auraDark');
+                btn.classList.remove('text-slate-400');
+
+                const filter = btn.getAttribute('data-filter');
+                portfolioItems.forEach(item => {
+                    if (filter === 'all' || item.classList.contains(filter)) {
+                        item.style.display = 'block';
+                    } else {
+                        item.style.display = 'none';
+                    }
+                });
+            });
+        });
+
+        // Interactive Before/After Slider Logic
+        const baContainer = document.getElementById('ba-container');
+        const baBeforeWrapper = document.getElementById('ba-before-wrapper');
+        const baBeforeImg = document.getElementById('ba-before-img');
+        const baHandle = document.getElementById('ba-handle');
+
+        function setBeforeImgWidth() {
+            baBeforeImg.style.width = `${baContainer.offsetWidth}px`;
+        }
+
+        window.addEventListener('resize', setBeforeImgWidth);
+        setBeforeImgWidth();
+
+        let isSliding = false;
+
+        const moveSlider = (x) => {
+            const rect = baContainer.getBoundingClientRect();
+            let pos = x - rect.left;
+            if (pos < 0) pos = 0;
+            if (pos > rect.width) pos = rect.width;
+
+            const percentage = (pos / rect.width) * 100;
+            baBeforeWrapper.style.width = `${percentage}%`;
+            baHandle.style.left = `${percentage}%`;
+        };
+
+        baContainer.addEventListener('mousedown', () => isSliding = true);
+        window.addEventListener('mouseup', () => isSliding = false);
+        window.addEventListener('mousemove', (e) => {
+            if (!isSliding) return;
+            moveSlider(e.clientX);
+        });
+
+        baContainer.addEventListener('touchstart', () => isSliding = true);
+        window.addEventListener('touchend', () => isSliding = false);
+        window.addEventListener('touchmove', (e) => {
+            if (!isSliding) return;
+            moveSlider(e.touches[0].clientX);
+        });
+    </script>
+</body>
+</html>
