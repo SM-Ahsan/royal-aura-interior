@@ -13,16 +13,18 @@
             theme: {
                 extend: {
                     colors: {
-                        auraGold: '#D4AF37',
-                        auraGoldHover: '#F3E5AB',
-                        auraDark: '#0B0F17',
-                        auraCard: '#151C28',
-                        auraCardHover: '#1E2738',
-                        auraBorder: '#2A3447'
+                        auraGold: '#C9A227',
+                        auraGoldHover: '#F0E4C0',
+                        auraDeepGold: '#96751C',
+                        auraCream: '#F7F1E1',
+                        auraDark: '#0A0C16',
+                        auraCard: '#141828',
+                        auraCardHover: '#1C2136',
+                        auraBorder: '#2B2F47'
                     },
                     fontFamily: {
-                        serif: ['Playfair Display', 'Georgia', 'serif'],
-                        sans: ['Plus Jakarta Sans', 'Inter', 'sans-serif']
+                        serif: ['Cormorant Garamond', 'Georgia', 'serif'],
+                        sans: ['Montserrat', 'sans-serif']
                     }
                 }
             }
@@ -32,24 +34,24 @@
     <!-- Google Fonts & Lucide Icons -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,800;1,400&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,400;1,500&family=Montserrat:wght@300;400;500;600;700&display=swap" rel="stylesheet">
     <script src="https://unpkg.com/lucide@latest"></script>
 
     <style>
         .gold-gradient-text {
-            background: linear-gradient(135deg, #FFF099 0%, #D4AF37 50%, #997A15 100%);
+            background: linear-gradient(135deg, #F7F1E1 0%, #C9A227 50%, #96751C 100%);
             -webkit-background-clip: text;
             -webkit-text-fill-color: transparent;
         }
         .gold-glow {
-            box-shadow: 0 0 25px rgba(212, 175, 55, 0.15);
+            box-shadow: 0 0 25px rgba(201, 162, 39, 0.15);
         }
         .bg-radial-halo {
-            background: radial-gradient(circle at 50% 20%, rgba(212, 175, 55, 0.08) 0%, rgba(11, 15, 23, 0) 70%);
+            background: radial-gradient(circle at 50% 20%, rgba(201, 162, 39, 0.08) 0%, rgba(10, 12, 22, 0) 70%);
         }
     </style>
 </head>
-<body class="bg-auraDark text-slate-200 font-sans antialiased selection:bg-auraGold selection:text-auraDark bg-radial-halo">
+<body class="bg-auraDark text-slate-200 font-sans font-light antialiased selection:bg-auraGold selection:text-auraDark bg-radial-halo">
 
     <!-- WhatsApp Floating Action Button -->
     <a href="https://wa.me/923166192130?text=Hello%20Royal%20Aura%20Interior%2C%20I%20would%20like%20to%20book%20a%20free%20design%20consultation." 
@@ -77,10 +79,10 @@
     <header class="sticky top-0 z-40 bg-auraDark/90 backdrop-blur-md border-b border-auraBorder/50">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between">
             <a href="#" class="flex items-center space-x-3 group">
-                <div class="w-10 h-10 rounded-lg bg-gradient-to-tr from-auraGold to-yellow-200 flex items-center justify-center font-bold text-auraDark text-xl shadow-lg group-hover:scale-105 transition-transform">RA</div>
+                <img src="logo-icon.png" alt="Royal Aura Interiors Crest" class="w-12 h-12 object-contain group-hover:scale-105 transition-transform">
                 <div>
                     <span class="font-serif text-xl font-bold tracking-wider gold-gradient-text block uppercase">Royal Aura</span>
-                    <span class="text-[9px] tracking-widest text-slate-400 uppercase block -mt-1 font-semibold">Interior & Execution</span>
+                    <span class="text-[9px] tracking-widest text-slate-400 uppercase block -mt-1 font-semibold">Spaces That Speak Before You Do</span>
                 </div>
             </a>
 
@@ -107,14 +109,15 @@
                     <i data-lucide="sparkles" class="w-3.5 h-3.5"></i>
                     <span>Bespoke Interior Architecture</span>
                 </div>
-                <h1 class="font-serif text-4xl sm:text-6xl font-normal text-white leading-tight mb-6">
+                <h1 class="font-serif text-4xl sm:text-6xl font-normal text-white leading-tight mb-4">
                     Redefining Spaces with <span class="gold-gradient-text italic font-semibold">Royal Precision</span> & Elegance.
                 </h1>
+                <p class="font-serif italic text-auraGold text-lg sm:text-xl mb-6 tracking-wide">"Spaces That Speak Before You Do"</p>
                 <p class="text-base sm:text-lg text-slate-400 mb-8 leading-relaxed font-light max-w-2xl">
                     From 3D concept visualization to flawless physical execution — zero contractor delays, transparent budgets, and architectural perfection for modern homes and commercial spaces.
                 </p>
                 <div class="flex flex-col sm:flex-row gap-4">
-                    <a href="#calculator" class="px-8 py-4 rounded-xl bg-auraGold text-auraDark font-bold text-center hover:bg-yellow-400 transition-all shadow-xl flex items-center justify-center space-x-2 text-sm uppercase tracking-wider">
+                    <a href="#calculator" class="px-8 py-4 rounded-xl bg-auraGold text-auraDark font-bold text-center hover:bg-auraGoldHover transition-all shadow-xl flex items-center justify-center space-x-2 text-sm uppercase tracking-wider">
                         <i data-lucide="calculator" class="w-4 h-4"></i>
                         <span>Calculate Project Cost</span>
                     </a>
@@ -214,9 +217,9 @@
             <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8" id="portfolio-grid">
                 
                 <!-- Project 1 -->
-                <div class="portfolio-item mediawall residential overflow-hidden rounded-2xl bg-auraCard border border-auraBorder group cursor-pointer" onclick="openLightbox('image_0.jpeg', 'Wood Grain & Louver Media Wall', 'Media Wall Project')">
+                <div class="portfolio-item mediawall residential overflow-hidden rounded-2xl bg-auraCard border border-auraBorder group cursor-pointer" onclick="openLightbox('image_0.png', 'Wood Grain & Louver Media Wall', 'Media Wall Project')">
                     <div class="relative overflow-hidden h-72">
-                        <img src="image_0.jpeg" alt="Wood Grain & Louver Media Wall" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+                        <img src="image_0.png" alt="Wood Grain & Louver Media Wall" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
                         <div class="absolute inset-0 bg-gradient-to-t from-auraDark via-transparent to-transparent opacity-80"></div>
                         <div class="absolute bottom-4 left-4 right-4 flex justify-between items-end">
                             <div>
@@ -231,9 +234,9 @@
                 </div>
 
                 <!-- Project 2 -->
-                <div class="portfolio-item ceiling residential overflow-hidden rounded-2xl bg-auraCard border border-auraBorder group cursor-pointer" onclick="openLightbox('image_1.jpeg', 'Classical French Moulding & Fluted Wall', 'Ceiling & Wall Treatment')">
+                <div class="portfolio-item ceiling residential overflow-hidden rounded-2xl bg-auraCard border border-auraBorder group cursor-pointer" onclick="openLightbox('image_1.png', 'Classical French Moulding & Fluted Wall', 'Ceiling & Wall Treatment')">
                     <div class="relative overflow-hidden h-72">
-                        <img src="image_1.jpeg" alt="French Moulding & Wall Fluting" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+                        <img src="image_1.png" alt="French Moulding & Wall Fluting" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
                         <div class="absolute inset-0 bg-gradient-to-t from-auraDark via-transparent to-transparent opacity-80"></div>
                         <div class="absolute bottom-4 left-4 right-4 flex justify-between items-end">
                             <div>
@@ -248,9 +251,9 @@
                 </div>
 
                 <!-- Project 3 -->
-                <div class="portfolio-item residential ceiling overflow-hidden rounded-2xl bg-auraCard border border-auraBorder group cursor-pointer" onclick="openLightbox('image_2.jpeg', 'Master Bedroom Tray Ceiling & Drapery', 'Residential')">
+                <div class="portfolio-item residential ceiling overflow-hidden rounded-2xl bg-auraCard border border-auraBorder group cursor-pointer" onclick="openLightbox('image_2.png', 'Master Bedroom Tray Ceiling & Drapery', 'Residential')">
                     <div class="relative overflow-hidden h-72">
-                        <img src="image_2.jpeg" alt="Master Bedroom POP Ceiling" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+                        <img src="image_2.png" alt="Master Bedroom POP Ceiling" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
                         <div class="absolute inset-0 bg-gradient-to-t from-auraDark via-transparent to-transparent opacity-80"></div>
                         <div class="absolute bottom-4 left-4 right-4 flex justify-between items-end">
                             <div>
@@ -265,9 +268,9 @@
                 </div>
 
                 <!-- Project 4 -->
-                <div class="portfolio-item kitchen residential overflow-hidden rounded-2xl bg-auraCard border border-auraBorder group cursor-pointer" onclick="openLightbox('image_3.jpeg', 'High-Gloss Slate Grey Modular Kitchen', 'Kitchen Design')">
+                <div class="portfolio-item kitchen residential overflow-hidden rounded-2xl bg-auraCard border border-auraBorder group cursor-pointer" onclick="openLightbox('image_3.png', 'High-Gloss Slate Grey Modular Kitchen', 'Kitchen Design')">
                     <div class="relative overflow-hidden h-72">
-                        <img src="image_3.jpeg" alt="Slate Grey Modular Kitchen" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+                        <img src="image_3.png" alt="Slate Grey Modular Kitchen" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
                         <div class="absolute inset-0 bg-gradient-to-t from-auraDark via-transparent to-transparent opacity-80"></div>
                         <div class="absolute bottom-4 left-4 right-4 flex justify-between items-end">
                             <div>
@@ -330,7 +333,7 @@
 
             <div class="relative h-[400px] sm:h-[500px] rounded-2xl overflow-hidden border border-auraBorder shadow-2xl select-none" id="ba-container">
                 <!-- After Image (Background) -->
-                <img src="image_0.jpeg" alt="Finished Interior" class="absolute inset-0 w-full h-full object-cover">
+                <img src="image_0.png" alt="Finished Interior" class="absolute inset-0 w-full h-full object-cover">
                 <span class="absolute top-4 right-4 bg-auraDark/80 backdrop-blur-md text-auraGold px-3 py-1 rounded-full text-xs font-semibold border border-auraGold/30 uppercase tracking-widest">Completed Finish</span>
 
                 <!-- Before Image (Overlay) -->
@@ -391,7 +394,7 @@
                         <div class="text-[10px] text-slate-400 uppercase tracking-widest font-semibold">Estimated Budget</div>
                         <div id="calc-result" class="text-3xl font-bold font-serif gold-gradient-text mt-1">PKR 2,400,000</div>
                     </div>
-                    <button onclick="bookCalculatedQuote()" class="w-full sm:w-auto px-8 py-4 rounded-xl bg-auraGold text-auraDark font-bold hover:bg-yellow-400 transition-all text-xs uppercase tracking-wider shadow-lg">
+                    <button onclick="bookCalculatedQuote()" class="w-full sm:w-auto px-8 py-4 rounded-xl bg-auraGold text-auraDark font-bold hover:bg-auraGoldHover transition-all text-xs uppercase tracking-wider shadow-lg">
                         Lock Estimate on WhatsApp
                     </button>
                 </div>
@@ -455,7 +458,7 @@
                         <i data-lucide="phone" class="w-4 h-4 text-auraGold"></i>
                         <span>Call +92 316 6192130</span>
                     </a>
-                    <a href="https://wa.me/923166192130" target="_blank" class="px-6 py-3 rounded-full bg-auraGold text-auraDark font-bold text-xs uppercase tracking-wider hover:bg-yellow-400 transition-all flex items-center space-x-2">
+                    <a href="https://wa.me/923166192130" target="_blank" class="px-6 py-3 rounded-full bg-auraGold text-auraDark font-bold text-xs uppercase tracking-wider hover:bg-auraGoldHover transition-all flex items-center space-x-2">
                         <i data-lucide="message-circle" class="w-4 h-4"></i>
                         <span>WhatsApp Us</span>
                     </a>
