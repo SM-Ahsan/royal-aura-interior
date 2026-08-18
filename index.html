@@ -5,7 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Royal Aura Interior | Luxury Interior Architecture & Turnkey Execution</title>
     <meta name="description" content="Bespoke interior design, 3D visualization, false ceilings, media walls, and turnkey execution. Transform your home with Royal Aura Interior.">
-    
+
     <!-- Tailwind CSS CDN -->
     <script src="https://cdn.tailwindcss.com"></script>
     <script>
@@ -49,13 +49,22 @@
         .bg-radial-halo {
             background: radial-gradient(circle at 50% 20%, rgba(201, 162, 39, 0.08) 0%, rgba(10, 12, 22, 0) 70%);
         }
+        .section-label::before {
+            content: '';
+            display: inline-block;
+            width: 20px;
+            height: 1px;
+            background: #C9A227;
+            margin-right: 8px;
+            vertical-align: middle;
+        }
     </style>
 </head>
-<body class="bg-auraDark text-slate-200 font-sans font-light antialiased selection:bg-auraGold selection:text-auraDark bg-radial-halo">
+<body class="bg-auraDark text-slate-200 font-sans font-light antialiased selection:bg-auraGold selection:text-auraDark">
 
     <!-- WhatsApp Floating Action Button -->
-    <a href="https://wa.me/923166192130?text=Hello%20Royal%20Aura%20Interior%2C%20I%20would%20like%20to%20book%20a%20free%20design%20consultation." 
-       target="_blank" 
+    <a href="https://wa.me/923166192130?text=Hello%20Royal%20Aura%20Interior%2C%20I%20would%20like%20to%20book%20a%20free%20design%20consultation."
+       target="_blank"
        rel="noopener noreferrer"
        class="fixed bottom-6 right-6 z-50 bg-emerald-500 hover:bg-emerald-600 text-white p-4 rounded-full shadow-2xl flex items-center justify-center transition-all hover:scale-110 gold-glow group"
        aria-label="Chat on WhatsApp">
@@ -86,24 +95,31 @@
                 </div>
             </a>
 
-            <nav class="hidden md:flex space-x-8 text-xs uppercase tracking-widest font-semibold text-slate-300">
+            <nav class="hidden lg:flex space-x-8 text-xs uppercase tracking-widest font-semibold text-slate-300">
+                <a href="#" class="hover:text-auraGold transition-colors">Home</a>
                 <a href="#services" class="hover:text-auraGold transition-colors">Services</a>
                 <a href="#portfolio" class="hover:text-auraGold transition-colors">Portfolio</a>
-                <a href="#transformation" class="hover:text-auraGold transition-colors">Transformation</a>
-                <a href="#calculator" class="hover:text-auraGold transition-colors">Estimator</a>
-                <a href="#contact-info" class="hover:text-auraGold transition-colors">Contact Us</a>
+                <a href="#why-us" class="hover:text-auraGold transition-colors">Why Us</a>
+                <a href="#process" class="hover:text-auraGold transition-colors">Process</a>
+                <a href="#contact-info" class="hover:text-auraGold transition-colors">Contact</a>
             </nav>
 
-            <a href="https://wa.me/923166192130?text=Hello%20Royal%20Aura%20Interior%2C%20I%20would%20like%20to%20book%20a%20site%20visit." target="_blank" class="hidden sm:inline-flex items-center space-x-2 px-5 py-2.5 rounded-full border border-auraGold/60 text-auraGold hover:bg-auraGold hover:text-auraDark font-semibold text-xs uppercase tracking-wider transition-all gold-glow">
+            <a href="tel:+923166192130" class="hidden sm:inline-flex items-center space-x-2 px-5 py-2.5 rounded-full bg-auraGold text-auraDark hover:bg-auraGoldHover font-bold text-xs uppercase tracking-wider transition-all gold-glow">
                 <i data-lucide="phone" class="w-4 h-4"></i>
-                <span>+92 316 6192130</span>
+                <span>Call Now</span>
             </a>
         </div>
     </header>
 
     <!-- Hero Section -->
-    <section class="relative py-24 md:py-32 overflow-hidden border-b border-auraBorder/30">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+    <section class="relative overflow-hidden border-b border-auraBorder/30">
+        <div class="absolute inset-0">
+            <img src="image_2.jpeg" alt="Royal Aura Interior finished space" class="w-full h-full object-cover">
+            <div class="absolute inset-0 bg-auraDark/85"></div>
+            <div class="absolute inset-0 bg-radial-halo"></div>
+        </div>
+
+        <div class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-24 md:py-36">
             <div class="max-w-3xl">
                 <div class="inline-flex items-center space-x-2 px-3.5 py-1.5 rounded-full bg-auraGold/10 border border-auraGold/30 text-auraGold text-xs font-semibold uppercase tracking-wider mb-6">
                     <i data-lucide="sparkles" class="w-3.5 h-3.5"></i>
@@ -113,7 +129,7 @@
                     Redefining Spaces with <span class="gold-gradient-text italic font-semibold">Royal Precision</span> & Elegance.
                 </h1>
                 <p class="font-serif italic text-auraGold text-lg sm:text-xl mb-6 tracking-wide">"Spaces That Speak Before You Do"</p>
-                <p class="text-base sm:text-lg text-slate-400 mb-8 leading-relaxed font-light max-w-2xl">
+                <p class="text-base sm:text-lg text-slate-300 mb-8 leading-relaxed font-light max-w-2xl">
                     From 3D concept visualization to flawless physical execution — zero contractor delays, transparent budgets, and architectural perfection for modern homes and commercial spaces.
                 </p>
                 <div class="flex flex-col sm:flex-row gap-4">
@@ -121,7 +137,7 @@
                         <i data-lucide="calculator" class="w-4 h-4"></i>
                         <span>Calculate Project Cost</span>
                     </a>
-                    <a href="tel:+923166192130" class="px-8 py-4 rounded-xl bg-auraCard border border-auraBorder text-slate-200 font-semibold text-center hover:border-auraGold/50 transition-all flex items-center justify-center space-x-2 text-sm uppercase tracking-wider">
+                    <a href="tel:+923166192130" class="px-8 py-4 rounded-xl bg-auraDark/60 border border-auraBorder text-slate-200 font-semibold text-center hover:border-auraGold/50 transition-all flex items-center justify-center space-x-2 text-sm uppercase tracking-wider backdrop-blur-sm">
                         <i data-lucide="phone-call" class="w-4 h-4 text-auraGold"></i>
                         <span>Call +92 316 6192130</span>
                     </a>
@@ -154,41 +170,69 @@
         </div>
     </section>
 
+    <!-- Intro / Positioning Section -->
+    <section class="py-24 border-b border-auraBorder/30">
+        <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <span class="text-xs font-semibold uppercase tracking-widest text-auraGold section-label">Who We Are</span>
+            <h2 class="font-serif text-3xl md:text-4xl font-normal text-white mt-3 mb-6">End-to-End Interior Solutions, Under One Roof</h2>
+            <p class="text-slate-400 leading-relaxed max-w-3xl mx-auto">
+                Most homeowners come to us after dealing with contractor delays, hidden costs, and inconsistent finishing from managing designers, carpenters, and electricians separately. Royal Aura Interior removes that friction — our in-house team handles everything from 3D concept visualization to final handover, with transparent budgets and a workmanship guarantee on every project, for residential and commercial spaces alike.
+            </p>
+        </div>
+    </section>
+
     <!-- Services Section -->
     <section id="services" class="py-24 border-b border-auraBorder/30">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div class="text-center max-w-2xl mx-auto mb-16">
-                <span class="text-xs font-semibold uppercase tracking-widest text-auraGold">Craftsmanship & Execution</span>
-                <h2 class="font-serif text-3xl md:text-4xl font-normal text-white mt-2">End-to-End Solutions</h2>
-                <div class="w-12 h-0.5 bg-auraGold mx-auto mt-4"></div>
+                <span class="text-xs font-semibold uppercase tracking-widest text-auraGold section-label">Craftsmanship & Execution</span>
+                <h2 class="font-serif text-3xl md:text-4xl font-normal text-white mt-3">End-to-End Solutions</h2>
             </div>
 
             <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
                 <!-- Service 1 -->
-                <div class="p-8 rounded-2xl bg-auraCard border border-auraBorder hover:border-auraGold/40 transition-all hover:-translate-y-1 duration-300 group">
-                    <div class="w-14 h-14 rounded-xl bg-auraGold/10 text-auraGold flex items-center justify-center mb-6 group-hover:scale-110 transition-transform">
-                        <i data-lucide="layers" class="w-7 h-7"></i>
+                <div class="rounded-2xl bg-auraCard border border-auraBorder hover:border-auraGold/40 transition-all hover:-translate-y-1 duration-300 group overflow-hidden">
+                    <div class="relative h-48 overflow-hidden">
+                        <img src="image_0.jpeg" alt="Wall Treatments & Panels" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+                        <div class="absolute inset-0 bg-gradient-to-t from-auraCard via-auraCard/10 to-transparent"></div>
+                        <div class="absolute bottom-3 left-3 w-12 h-12 rounded-xl bg-auraGold/90 text-auraDark flex items-center justify-center shadow-lg">
+                            <i data-lucide="layers" class="w-6 h-6"></i>
+                        </div>
                     </div>
-                    <h3 class="font-serif text-xl font-semibold text-white mb-3">Wall Treatments & Panels</h3>
-                    <p class="text-slate-400 text-sm leading-relaxed">High-gloss UV marble sheets, acoustic fluted WPC louvers, charcoal accent walling, and classical French mouldings.</p>
+                    <div class="p-8 pt-6">
+                        <h3 class="font-serif text-xl font-semibold text-white mb-3">Wall Treatments & Panels</h3>
+                        <p class="text-slate-400 text-sm leading-relaxed">High-gloss UV marble sheets, acoustic fluted WPC louvers, charcoal accent walling, and classical French mouldings.</p>
+                    </div>
                 </div>
 
                 <!-- Service 2 -->
-                <div class="p-8 rounded-2xl bg-auraCard border border-auraBorder hover:border-auraGold/40 transition-all hover:-translate-y-1 duration-300 group">
-                    <div class="w-14 h-14 rounded-xl bg-auraGold/10 text-auraGold flex items-center justify-center mb-6 group-hover:scale-110 transition-transform">
-                        <i data-lucide="sun" class="w-7 h-7"></i>
+                <div class="rounded-2xl bg-auraCard border border-auraBorder hover:border-auraGold/40 transition-all hover:-translate-y-1 duration-300 group overflow-hidden">
+                    <div class="relative h-48 overflow-hidden">
+                        <img src="image_2.jpeg" alt="Architectural Ceilings & Lighting" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+                        <div class="absolute inset-0 bg-gradient-to-t from-auraCard via-auraCard/10 to-transparent"></div>
+                        <div class="absolute bottom-3 left-3 w-12 h-12 rounded-xl bg-auraGold/90 text-auraDark flex items-center justify-center shadow-lg">
+                            <i data-lucide="sun" class="w-6 h-6"></i>
+                        </div>
                     </div>
-                    <h3 class="font-serif text-xl font-semibold text-white mb-3">Architectural Ceilings & Lighting</h3>
-                    <p class="text-slate-400 text-sm leading-relaxed">Gypsum and POP false ceilings integrated with ambient COB strip profiles, drop-down coves, and magnetic light tracks.</p>
+                    <div class="p-8 pt-6">
+                        <h3 class="font-serif text-xl font-semibold text-white mb-3">Architectural Ceilings & Lighting</h3>
+                        <p class="text-slate-400 text-sm leading-relaxed">Gypsum and POP false ceilings integrated with ambient COB strip profiles, drop-down coves, and magnetic light tracks.</p>
+                    </div>
                 </div>
 
                 <!-- Service 3 -->
-                <div class="p-8 rounded-2xl bg-auraCard border border-auraBorder hover:border-auraGold/40 transition-all hover:-translate-y-1 duration-300 group">
-                    <div class="w-14 h-14 rounded-xl bg-auraGold/10 text-auraGold flex items-center justify-center mb-6 group-hover:scale-110 transition-transform">
-                        <i data-lucide="chef-hat" class="w-7 h-7"></i>
+                <div class="rounded-2xl bg-auraCard border border-auraBorder hover:border-auraGold/40 transition-all hover:-translate-y-1 duration-300 group overflow-hidden">
+                    <div class="relative h-48 overflow-hidden">
+                        <img src="image_3.jpeg" alt="Bespoke Kitchens & Joinery" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+                        <div class="absolute inset-0 bg-gradient-to-t from-auraCard via-auraCard/10 to-transparent"></div>
+                        <div class="absolute bottom-3 left-3 w-12 h-12 rounded-xl bg-auraGold/90 text-auraDark flex items-center justify-center shadow-lg">
+                            <i data-lucide="chef-hat" class="w-6 h-6"></i>
+                        </div>
                     </div>
-                    <h3 class="font-serif text-xl font-semibold text-white mb-3">Bespoke Kitchens & Joinery</h3>
-                    <p class="text-slate-400 text-sm leading-relaxed">Custom acrylic and tactile high-gloss modular kitchens, quartz worktops, TV units, and hidden storage wardrobes.</p>
+                    <div class="p-8 pt-6">
+                        <h3 class="font-serif text-xl font-semibold text-white mb-3">Bespoke Kitchens & Joinery</h3>
+                        <p class="text-slate-400 text-sm leading-relaxed">Custom acrylic and tactile high-gloss modular kitchens, quartz worktops, TV units, and hidden storage wardrobes.</p>
+                    </div>
                 </div>
             </div>
         </div>
@@ -197,25 +241,24 @@
     <!-- Portfolio Gallery Section -->
     <section id="portfolio" class="py-24 border-b border-auraBorder/30">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div class="flex flex-col md:flex-row justify-between items-start md:items-end mb-12 gap-6">
-                <div>
-                    <span class="text-xs font-semibold uppercase tracking-widest text-auraGold">Real Site Portfolio</span>
-                    <h2 class="font-serif text-3xl md:text-4xl font-normal text-white mt-1">Our Recent Projects</h2>
-                </div>
+            <div class="text-center max-w-2xl mx-auto mb-10">
+                <span class="text-xs font-semibold uppercase tracking-widest text-auraGold section-label">Real Site Portfolio</span>
+                <h2 class="font-serif text-3xl md:text-4xl font-normal text-white mt-3">Our Recent Projects</h2>
+                <p class="text-slate-400 text-sm mt-3">Real projects completed for our clients — not design samples. Each photo shows actual finishing quality.</p>
+            </div>
 
-                <!-- Filter Controls -->
-                <div class="flex flex-wrap gap-2 bg-auraCard p-1.5 rounded-xl border border-auraBorder">
-                    <button class="filter-btn active px-4 py-2 rounded-lg text-xs font-semibold uppercase tracking-wider bg-auraGold text-auraDark transition-all" data-filter="all">All Works</button>
-                    <button class="filter-btn px-4 py-2 rounded-lg text-xs font-semibold uppercase tracking-wider text-slate-400 hover:text-white transition-all" data-filter="residential">Residential</button>
-                    <button class="filter-btn px-4 py-2 rounded-lg text-xs font-semibold uppercase tracking-wider text-slate-400 hover:text-white transition-all" data-filter="mediawall">Media Walls</button>
-                    <button class="filter-btn px-4 py-2 rounded-lg text-xs font-semibold uppercase tracking-wider text-slate-400 hover:text-white transition-all" data-filter="kitchen">Kitchens</button>
-                    <button class="filter-btn px-4 py-2 rounded-lg text-xs font-semibold uppercase tracking-wider text-slate-400 hover:text-white transition-all" data-filter="ceiling">Ceilings & Walls</button>
-                </div>
+            <!-- Filter Controls -->
+            <div class="flex flex-wrap justify-center gap-2 bg-auraCard p-1.5 rounded-xl border border-auraBorder mb-12 max-w-2xl mx-auto">
+                <button class="filter-btn active px-4 py-2 rounded-lg text-xs font-semibold uppercase tracking-wider bg-auraGold text-auraDark transition-all" data-filter="all">All Works</button>
+                <button class="filter-btn px-4 py-2 rounded-lg text-xs font-semibold uppercase tracking-wider text-slate-400 hover:text-white transition-all" data-filter="residential">Residential</button>
+                <button class="filter-btn px-4 py-2 rounded-lg text-xs font-semibold uppercase tracking-wider text-slate-400 hover:text-white transition-all" data-filter="mediawall">Media Walls</button>
+                <button class="filter-btn px-4 py-2 rounded-lg text-xs font-semibold uppercase tracking-wider text-slate-400 hover:text-white transition-all" data-filter="kitchen">Kitchens</button>
+                <button class="filter-btn px-4 py-2 rounded-lg text-xs font-semibold uppercase tracking-wider text-slate-400 hover:text-white transition-all" data-filter="ceiling">Ceilings & Walls</button>
             </div>
 
             <!-- Portfolio Grid -->
             <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8" id="portfolio-grid">
-                
+
                 <!-- Project 1 -->
                 <div class="portfolio-item mediawall residential overflow-hidden rounded-2xl bg-auraCard border border-auraBorder group cursor-pointer" onclick="openLightbox('image_0.jpeg', 'Wood Grain & Louver Media Wall', 'Media Wall Project')">
                     <div class="relative overflow-hidden h-72">
@@ -323,42 +366,121 @@
     </section>
 
     <!-- Visual Before / After Transformation Slider -->
-<!-- Visual Before / After Transformation Slider -->
-<section id="transformation" class="py-24 border-b border-auraBorder/30">
-    <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div class="text-center mb-12">
-            <span class="text-xs font-semibold uppercase tracking-widest text-auraGold">Execution Quality</span>
-            <h2 class="font-serif text-3xl md:text-4xl font-normal text-white mt-2">Before & After Transformation</h2>
-            <p class="text-slate-400 text-sm mt-2">Drag the slider to see how we turn grey-structure site work into luxury interiors.</p>
-        </div>
-
-        <div class="relative h-[400px] sm:h-[500px] rounded-2xl overflow-hidden border border-auraBorder shadow-2xl select-none touch-none" id="ba-container">
-            <!-- After Image (Background) -->
-            <img src="image_3.jpeg" alt="Finished Modular Kitchen" class="absolute inset-0 w-full h-full object-cover">
-            <span class="absolute top-4 right-4 z-20 bg-auraDark/80 backdrop-blur-md text-auraGold px-3 py-1 rounded-full text-xs font-semibold border border-auraGold/30 uppercase tracking-widest pointer-events-none">Completed Finish</span>
-
-            <!-- Before Image (Overlay) -->
-            <div class="absolute inset-y-0 left-0 w-1/2 overflow-hidden z-10" id="ba-before-wrapper">
-                <img src="raw_construction.jpeg" alt="Construction Site Kitchen" class="absolute inset-y-0 left-0 h-full max-w-none object-cover" id="ba-before-img">
-                <span class="absolute top-4 left-4 bg-auraDark/80 backdrop-blur-md text-slate-300 px-3 py-1 rounded-full text-xs font-semibold border border-auraBorder uppercase tracking-widest pointer-events-none">Raw Construction</span>
+    <section id="transformation" class="py-24 border-b border-auraBorder/30">
+        <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-12">
+                <span class="text-xs font-semibold uppercase tracking-widest text-auraGold section-label">Execution Quality</span>
+                <h2 class="font-serif text-3xl md:text-4xl font-normal text-white mt-3">Before & After Transformation</h2>
+                <p class="text-slate-400 text-sm mt-2">Drag the slider to see how we turn grey-structure site work into luxury interiors.</p>
             </div>
 
-            <!-- Handle / Divider -->
-            <div class="absolute inset-y-0 w-1 bg-auraGold cursor-ew-resize flex items-center justify-center shadow-2xl z-30" id="ba-handle" style="left: 50%;">
-                <div class="w-8 h-8 rounded-full bg-auraGold text-auraDark flex items-center justify-center shadow-lg border border-white">
-                    <i data-lucide="chevrons-left-right" class="w-4 h-4"></i>
+            <div class="relative h-[400px] sm:h-[500px] rounded-2xl overflow-hidden border border-auraBorder shadow-2xl select-none" id="ba-container">
+                <!-- After Image (Background) -->
+                <img src="image_1.jpeg" alt="Finished Interior" class="absolute inset-0 w-full h-full object-cover">
+                <span class="absolute top-4 right-4 bg-auraDark/80 backdrop-blur-md text-auraGold px-3 py-1 rounded-full text-xs font-semibold border border-auraGold/30 uppercase tracking-widest">Completed Finish</span>
+
+                <!-- Before Image (Overlay) -->
+                <div class="absolute inset-y-0 left-0 w-1/2 overflow-hidden" id="ba-before-wrapper">
+                    <img src="https://images.unsplash.com/photo-1541888946425-d0fbb186a5b7?auto=format&fit=crop&w=1200&q=80" alt="Construction Site" class="absolute inset-y-0 left-0 h-full max-w-none object-cover" id="ba-before-img">
+                    <span class="absolute top-4 left-4 bg-auraDark/80 backdrop-blur-md text-slate-300 px-3 py-1 rounded-full text-xs font-semibold border border-auraBorder uppercase tracking-widest">Raw Construction</span>
+                </div>
+
+                <!-- Handle / Divider -->
+                <div class="absolute inset-y-0 w-1 bg-auraGold cursor-ew-resize flex items-center justify-center shadow-2xl" id="ba-handle" style="left: 50%;">
+                    <div class="w-8 h-8 rounded-full bg-auraGold text-auraDark flex items-center justify-center shadow-lg border border-white">
+                        <i data-lucide="chevrons-left-right" class="w-4 h-4"></i>
+                    </div>
+                </div>
+            </div>
+            <p class="text-slate-500 text-xs mt-4 text-center">* Raw construction photo shown is a placeholder — send us your jobsite photo and we'll swap it in.</p>
+        </div>
+    </section>
+
+    <!-- Why Choose Us -->
+    <section id="why-us" class="py-24 bg-auraCream text-auraDark border-b border-auraBorder/30">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-2xl mx-auto mb-16">
+                <span class="text-xs font-semibold uppercase tracking-widest text-auraDeepGold section-label">Why Choose Us</span>
+                <h2 class="font-serif text-3xl md:text-4xl font-normal text-auraDark mt-3">Unlike Typical Contractors in Karachi</h2>
+                <p class="text-auraDark/60 text-sm mt-3">We focus on planned interiors, not random labor work — every project starts with layout planning, material selection, and timeline scheduling before work begins.</p>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+                <div class="p-8 rounded-2xl bg-white border border-auraGold/20 shadow-sm text-center">
+                    <div class="w-14 h-14 rounded-full bg-auraGold/10 text-auraDeepGold flex items-center justify-center mx-auto mb-4">
+                        <i data-lucide="wallet" class="w-6 h-6"></i>
+                    </div>
+                    <h3 class="font-serif text-lg font-semibold text-auraDark mb-2">Transparent Budgets</h3>
+                    <p class="text-auraDark/60 text-xs leading-relaxed">Clear, upfront estimates with no hidden costs — see it yourself with our instant project calculator.</p>
+                </div>
+                <div class="p-8 rounded-2xl bg-white border border-auraGold/20 shadow-sm text-center">
+                    <div class="w-14 h-14 rounded-full bg-auraGold/10 text-auraDeepGold flex items-center justify-center mx-auto mb-4">
+                        <i data-lucide="hammer" class="w-6 h-6"></i>
+                    </div>
+                    <h3 class="font-serif text-lg font-semibold text-auraDark mb-2">In-House Craftsmen</h3>
+                    <p class="text-auraDark/60 text-xs leading-relaxed">100% in-house master craftsmen — no third-party subcontractors, no coordination gaps.</p>
+                </div>
+                <div class="p-8 rounded-2xl bg-white border border-auraGold/20 shadow-sm text-center">
+                    <div class="w-14 h-14 rounded-full bg-auraGold/10 text-auraDeepGold flex items-center justify-center mx-auto mb-4">
+                        <i data-lucide="shield-check" class="w-6 h-6"></i>
+                    </div>
+                    <h3 class="font-serif text-lg font-semibold text-auraDark mb-2">3-Year Guarantee</h3>
+                    <p class="text-auraDark/60 text-xs leading-relaxed">Every material and finish is backed by a 3-year workmanship guarantee.</p>
+                </div>
+                <div class="p-8 rounded-2xl bg-white border border-auraGold/20 shadow-sm text-center">
+                    <div class="w-14 h-14 rounded-full bg-auraGold/10 text-auraDeepGold flex items-center justify-center mx-auto mb-4">
+                        <i data-lucide="star" class="w-6 h-6"></i>
+                    </div>
+                    <h3 class="font-serif text-lg font-semibold text-auraDark mb-2">5.0 Rated Service</h3>
+                    <p class="text-auraDark/60 text-xs leading-relaxed">150+ turnkey projects delivered with a 5.0 average client rating.</p>
                 </div>
             </div>
         </div>
-    </div>
-</section>
-    
+    </section>
+
+    <!-- Our Process -->
+    <section id="process" class="py-24 border-b border-auraBorder/30">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-2xl mx-auto mb-16">
+                <span class="text-xs font-semibold uppercase tracking-widest text-auraGold section-label">How We Work</span>
+                <h2 class="font-serif text-3xl md:text-4xl font-normal text-white mt-3">Our Process</h2>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <div class="p-8 rounded-2xl bg-auraCard border border-auraBorder relative">
+                    <span class="font-serif text-5xl font-bold text-auraGold/20 absolute top-4 right-6">01</span>
+                    <div class="w-14 h-14 rounded-xl bg-auraGold/10 text-auraGold flex items-center justify-center mb-6">
+                        <i data-lucide="calendar-check" class="w-7 h-7"></i>
+                    </div>
+                    <h3 class="font-serif text-xl font-semibold text-white mb-3">Consultation & Site Visit</h3>
+                    <p class="text-slate-400 text-sm leading-relaxed">Reach out by phone or WhatsApp — we schedule a site visit to understand your space, needs, and budget.</p>
+                </div>
+                <div class="p-8 rounded-2xl bg-auraCard border border-auraBorder relative">
+                    <span class="font-serif text-5xl font-bold text-auraGold/20 absolute top-4 right-6">02</span>
+                    <div class="w-14 h-14 rounded-xl bg-auraGold/10 text-auraGold flex items-center justify-center mb-6">
+                        <i data-lucide="ruler" class="w-7 h-7"></i>
+                    </div>
+                    <h3 class="font-serif text-xl font-semibold text-white mb-3">3D Design & Material Selection</h3>
+                    <p class="text-slate-400 text-sm leading-relaxed">We visualize your space in 3D and help you choose the right finish grade before any work begins.</p>
+                </div>
+                <div class="p-8 rounded-2xl bg-auraCard border border-auraBorder relative">
+                    <span class="font-serif text-5xl font-bold text-auraGold/20 absolute top-4 right-6">03</span>
+                    <div class="w-14 h-14 rounded-xl bg-auraGold/10 text-auraGold flex items-center justify-center mb-6">
+                        <i data-lucide="check-circle-2" class="w-7 h-7"></i>
+                    </div>
+                    <h3 class="font-serif text-xl font-semibold text-white mb-3">Execution & Handover</h3>
+                    <p class="text-slate-400 text-sm leading-relaxed">Our in-house craftsmen execute the plan with precision, backed by a 3-year workmanship guarantee.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
     <!-- Project Cost Calculator -->
     <section id="calculator" class="py-24 bg-auraCard/30 border-b border-auraBorder/30">
         <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
             <div class="text-center mb-12">
-                <span class="text-xs font-semibold uppercase tracking-widest text-auraGold">Instant Budget Estimator</span>
-                <h2 class="font-serif text-3xl md:text-4xl font-normal text-white mt-2">Project Cost Calculator</h2>
+                <span class="text-xs font-semibold uppercase tracking-widest text-auraGold section-label">Instant Budget Estimator</span>
+                <h2 class="font-serif text-3xl md:text-4xl font-normal text-white mt-3">Project Cost Calculator</h2>
                 <p class="text-slate-400 text-sm mt-2">Select your parameters below to generate a ballpark estimate for your space.</p>
             </div>
 
@@ -403,13 +525,57 @@
         </div>
     </section>
 
+    <!-- FAQ Section -->
+    <section id="faq" class="py-24 border-b border-auraBorder/30">
+        <div class="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-12">
+                <span class="text-xs font-semibold uppercase tracking-widest text-auraGold section-label">Common Questions</span>
+                <h2 class="font-serif text-3xl md:text-4xl font-normal text-white mt-3">Frequently Asked Questions</h2>
+            </div>
+
+            <div class="space-y-4">
+                <details class="group p-6 rounded-xl bg-auraCard border border-auraBorder">
+                    <summary class="flex justify-between items-center cursor-pointer font-serif text-lg text-white font-semibold list-none">
+                        How much does an interior project cost?
+                        <i data-lucide="plus" class="w-5 h-5 text-auraGold group-open:hidden"></i>
+                        <i data-lucide="minus" class="w-5 h-5 text-auraGold hidden group-open:block"></i>
+                    </summary>
+                    <p class="text-slate-400 text-sm mt-4 leading-relaxed">Cost depends on your covered area and finish grade. Use our Instant Budget Estimator above for a ballpark figure, or WhatsApp us your space details for a firm quotation.</p>
+                </details>
+                <details class="group p-6 rounded-xl bg-auraCard border border-auraBorder">
+                    <summary class="flex justify-between items-center cursor-pointer font-serif text-lg text-white font-semibold list-none">
+                        What services do you provide?
+                        <i data-lucide="plus" class="w-5 h-5 text-auraGold group-open:hidden"></i>
+                        <i data-lucide="minus" class="w-5 h-5 text-auraGold hidden group-open:block"></i>
+                    </summary>
+                    <p class="text-slate-400 text-sm mt-4 leading-relaxed">Wall treatments and panels, architectural ceilings and lighting, and bespoke kitchens and joinery — from 3D design through to turnkey execution, for residential and commercial spaces.</p>
+                </details>
+                <details class="group p-6 rounded-xl bg-auraCard border border-auraBorder">
+                    <summary class="flex justify-between items-center cursor-pointer font-serif text-lg text-white font-semibold list-none">
+                        Is the finished work guaranteed?
+                        <i data-lucide="plus" class="w-5 h-5 text-auraGold group-open:hidden"></i>
+                        <i data-lucide="minus" class="w-5 h-5 text-auraGold hidden group-open:block"></i>
+                    </summary>
+                    <p class="text-slate-400 text-sm mt-4 leading-relaxed">Yes — every project is backed by a 3-year workmanship guarantee, executed by our 100% in-house team of master craftsmen.</p>
+                </details>
+                <details class="group p-6 rounded-xl bg-auraCard border border-auraBorder">
+                    <summary class="flex justify-between items-center cursor-pointer font-serif text-lg text-white font-semibold list-none">
+                        How do I get started?
+                        <i data-lucide="plus" class="w-5 h-5 text-auraGold group-open:hidden"></i>
+                        <i data-lucide="minus" class="w-5 h-5 text-auraGold hidden group-open:block"></i>
+                    </summary>
+                    <p class="text-slate-400 text-sm mt-4 leading-relaxed">Call or WhatsApp us to book a site consultation — we'll assess your space and walk you through design options and material grades.</p>
+                </details>
+            </div>
+        </div>
+    </section>
+
     <!-- Dedicated Contact Info Section -->
     <section id="contact-info" class="py-24 border-b border-auraBorder/30">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div class="text-center max-w-2xl mx-auto mb-16">
-                <span class="text-xs font-semibold uppercase tracking-widest text-auraGold">Get In Touch</span>
-                <h2 class="font-serif text-3xl md:text-4xl font-normal text-white mt-2">Direct Contact Information</h2>
-                <div class="w-12 h-0.5 bg-auraGold mx-auto mt-4"></div>
+                <span class="text-xs font-semibold uppercase tracking-widest text-auraGold section-label">Get In Touch</span>
+                <h2 class="font-serif text-3xl md:text-4xl font-normal text-white mt-3">Direct Contact Information</h2>
             </div>
 
             <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
@@ -449,20 +615,37 @@
     <!-- Footer -->
     <footer id="contact" class="bg-auraDark py-16 border-t border-auraBorder/50">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div class="flex flex-col md:flex-row justify-between items-center gap-8 border-b border-auraBorder/30 pb-12">
-                <div class="text-center md:text-left">
-                    <span class="font-serif text-2xl font-bold gold-gradient-text uppercase tracking-wider">Royal Aura Interior</span>
-                    <p class="text-slate-400 text-xs mt-2 max-w-md">Transforming residential and commercial properties with modern wall paneling, ceiling systems, and luxury execution.</p>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-10 border-b border-auraBorder/30 pb-12">
+                <div>
+                    <a href="#" class="flex items-center space-x-3 mb-4">
+                        <img src="logo-icon.png" alt="Royal Aura Interiors Crest" class="w-10 h-10 object-contain">
+                        <span class="font-serif text-xl font-bold gold-gradient-text uppercase tracking-wider">Royal Aura</span>
+                    </a>
+                    <p class="text-slate-400 text-xs leading-relaxed max-w-xs">Transforming residential and commercial properties with modern wall paneling, ceiling systems, and luxury turnkey execution across Karachi.</p>
                 </div>
-                <div class="flex flex-col sm:flex-row items-center gap-4">
-                    <a href="tel:+923166192130" class="px-6 py-3 rounded-full border border-auraBorder text-slate-300 font-semibold text-xs uppercase tracking-wider hover:border-auraGold transition-all flex items-center space-x-2">
-                        <i data-lucide="phone" class="w-4 h-4 text-auraGold"></i>
-                        <span>Call +92 316 6192130</span>
-                    </a>
-                    <a href="https://wa.me/923166192130" target="_blank" class="px-6 py-3 rounded-full bg-auraGold text-auraDark font-bold text-xs uppercase tracking-wider hover:bg-auraGoldHover transition-all flex items-center space-x-2">
-                        <i data-lucide="message-circle" class="w-4 h-4"></i>
-                        <span>WhatsApp Us</span>
-                    </a>
+                <div>
+                    <h4 class="text-white font-serif text-lg font-semibold mb-4">Quick Links</h4>
+                    <ul class="space-y-2 text-xs text-slate-400">
+                        <li><a href="#services" class="hover:text-auraGold transition-colors">Services</a></li>
+                        <li><a href="#portfolio" class="hover:text-auraGold transition-colors">Portfolio</a></li>
+                        <li><a href="#why-us" class="hover:text-auraGold transition-colors">Why Us</a></li>
+                        <li><a href="#process" class="hover:text-auraGold transition-colors">Our Process</a></li>
+                        <li><a href="#calculator" class="hover:text-auraGold transition-colors">Cost Calculator</a></li>
+                        <li><a href="#faq" class="hover:text-auraGold transition-colors">FAQs</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="text-white font-serif text-lg font-semibold mb-4">Get In Touch</h4>
+                    <div class="flex flex-col gap-3">
+                        <a href="tel:+923166192130" class="px-5 py-2.5 rounded-full border border-auraBorder text-slate-300 font-semibold text-xs uppercase tracking-wider hover:border-auraGold transition-all flex items-center justify-center space-x-2 w-fit">
+                            <i data-lucide="phone" class="w-4 h-4 text-auraGold"></i>
+                            <span>Call +92 316 6192130</span>
+                        </a>
+                        <a href="https://wa.me/923166192130" target="_blank" class="px-5 py-2.5 rounded-full bg-auraGold text-auraDark font-bold text-xs uppercase tracking-wider hover:bg-auraGoldHover transition-all flex items-center justify-center space-x-2 w-fit">
+                            <i data-lucide="message-circle" class="w-4 h-4"></i>
+                            <span>WhatsApp Us</span>
+                        </a>
+                    </div>
                 </div>
             </div>
             <div class="mt-8 text-center sm:text-left flex flex-col sm:flex-row justify-between items-center text-xs text-slate-500">
