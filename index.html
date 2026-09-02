@@ -84,6 +84,43 @@
         </div>
     </div>
 
+    <!-- Service Detail Modal -->
+    <div id="service-modal" class="fixed inset-0 z-50 bg-black/90 backdrop-blur-xl hidden overflow-y-auto p-4 sm:p-8">
+        <div class="max-w-5xl mx-auto bg-auraDark border border-auraBorder rounded-2xl relative my-8">
+            <button onclick="closeServiceModal()" class="absolute top-5 right-5 z-10 text-slate-400 hover:text-white p-2 rounded-full bg-auraCard border border-auraBorder">
+                <i data-lucide="x" class="w-5 h-5"></i>
+            </button>
+
+            <div class="relative h-56 sm:h-72 rounded-t-2xl overflow-hidden">
+                <img id="service-modal-cover" src="" alt="" class="w-full h-full object-cover">
+                <div class="absolute inset-0 bg-gradient-to-t from-auraDark via-auraDark/40 to-transparent"></div>
+                <div class="absolute bottom-5 left-6 right-6">
+                    <span id="service-modal-eyebrow" class="text-[10px] text-auraGold uppercase tracking-widest font-semibold block mb-1">Service</span>
+                    <h3 id="service-modal-title" class="font-serif text-2xl sm:text-3xl font-semibold text-white"></h3>
+                </div>
+            </div>
+
+            <div class="p-6 sm:p-8">
+                <p id="service-modal-blurb" class="text-slate-400 text-sm leading-relaxed mb-8 max-w-3xl"></p>
+
+                <div id="service-modal-types" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6"></div>
+
+                <p id="service-modal-note" class="text-slate-500 text-xs mt-8 italic"></p>
+
+                <div class="mt-8 pt-6 border-t border-auraBorder flex flex-col sm:flex-row gap-4">
+                    <a id="service-modal-whatsapp" href="#" target="_blank" class="flex-1 px-6 py-3.5 rounded-xl bg-auraGold text-auraDark font-bold text-center hover:bg-auraGoldHover transition-all text-xs uppercase tracking-wider flex items-center justify-center space-x-2">
+                        <i data-lucide="message-circle" class="w-4 h-4"></i>
+                        <span>Ask About This Service</span>
+                    </a>
+                    <a href="#calculator" onclick="closeServiceModal()" class="flex-1 px-6 py-3.5 rounded-xl bg-auraCard border border-auraBorder text-slate-200 font-semibold text-center hover:border-auraGold/50 transition-all text-xs uppercase tracking-wider flex items-center justify-center space-x-2">
+                        <i data-lucide="calculator" class="w-4 h-4 text-auraGold"></i>
+                        <span>Estimate My Project</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+
     <!-- Navigation Header -->
     <header class="sticky top-0 z-40 bg-auraDark/90 backdrop-blur-md border-b border-auraBorder/50">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between">
@@ -184,57 +221,25 @@
     <!-- Services Section -->
     <section id="services" class="py-24 border-b border-auraBorder/30">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div class="text-center max-w-2xl mx-auto mb-16">
+            <div class="text-center max-w-2xl mx-auto mb-10">
                 <span class="text-xs font-semibold uppercase tracking-widest text-auraGold section-label">Craftsmanship & Execution</span>
                 <h2 class="font-serif text-3xl md:text-4xl font-normal text-white mt-3">End-to-End Solutions</h2>
+                <p class="text-slate-400 text-sm mt-3">Tap any service below to see all its types, finishes, and photos.</p>
             </div>
 
-            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
-                <!-- Service 1 -->
-                <div class="rounded-2xl bg-auraCard border border-auraBorder hover:border-auraGold/40 transition-all hover:-translate-y-1 duration-300 group overflow-hidden">
-                    <div class="relative h-48 overflow-hidden">
-                        <img src="image_0.jpeg" alt="Wall Treatments & Panels" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
-                        <div class="absolute inset-0 bg-gradient-to-t from-auraCard via-auraCard/10 to-transparent"></div>
-                        <div class="absolute bottom-3 left-3 w-12 h-12 rounded-xl bg-auraGold/90 text-auraDark flex items-center justify-center shadow-lg">
-                            <i data-lucide="layers" class="w-6 h-6"></i>
-                        </div>
-                    </div>
-                    <div class="p-8 pt-6">
-                        <h3 class="font-serif text-xl font-semibold text-white mb-3">Wall Treatments & Panels</h3>
-                        <p class="text-slate-400 text-sm leading-relaxed">High-gloss UV marble sheets, acoustic fluted WPC louvers, charcoal accent walling, and classical French mouldings.</p>
-                    </div>
+            <!-- Renovation & Furnishing Banner -->
+            <div class="flex flex-col sm:flex-row items-center gap-6 p-6 sm:p-8 rounded-2xl bg-gradient-to-r from-auraGold/10 via-auraCard to-auraCard border border-auraGold/30 mb-16">
+                <div class="w-14 h-14 shrink-0 rounded-xl bg-auraGold/15 text-auraGold flex items-center justify-center">
+                    <i data-lucide="building-2" class="w-7 h-7"></i>
                 </div>
-
-                <!-- Service 2 -->
-                <div class="rounded-2xl bg-auraCard border border-auraBorder hover:border-auraGold/40 transition-all hover:-translate-y-1 duration-300 group overflow-hidden">
-                    <div class="relative h-48 overflow-hidden">
-                        <img src="image_2.jpeg" alt="Architectural Ceilings & Lighting" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
-                        <div class="absolute inset-0 bg-gradient-to-t from-auraCard via-auraCard/10 to-transparent"></div>
-                        <div class="absolute bottom-3 left-3 w-12 h-12 rounded-xl bg-auraGold/90 text-auraDark flex items-center justify-center shadow-lg">
-                            <i data-lucide="sun" class="w-6 h-6"></i>
-                        </div>
-                    </div>
-                    <div class="p-8 pt-6">
-                        <h3 class="font-serif text-xl font-semibold text-white mb-3">Architectural Ceilings & Lighting</h3>
-                        <p class="text-slate-400 text-sm leading-relaxed">Gypsum and POP false ceilings integrated with ambient COB strip profiles, drop-down coves, and magnetic light tracks.</p>
-                    </div>
-                </div>
-
-                <!-- Service 3 -->
-                <div class="rounded-2xl bg-auraCard border border-auraBorder hover:border-auraGold/40 transition-all hover:-translate-y-1 duration-300 group overflow-hidden">
-                    <div class="relative h-48 overflow-hidden">
-                        <img src="image_3.jpeg" alt="Bespoke Kitchens & Joinery" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
-                        <div class="absolute inset-0 bg-gradient-to-t from-auraCard via-auraCard/10 to-transparent"></div>
-                        <div class="absolute bottom-3 left-3 w-12 h-12 rounded-xl bg-auraGold/90 text-auraDark flex items-center justify-center shadow-lg">
-                            <i data-lucide="chef-hat" class="w-6 h-6"></i>
-                        </div>
-                    </div>
-                    <div class="p-8 pt-6">
-                        <h3 class="font-serif text-xl font-semibold text-white mb-3">Bespoke Kitchens & Joinery</h3>
-                        <p class="text-slate-400 text-sm leading-relaxed">Custom acrylic and tactile high-gloss modular kitchens, quartz worktops, TV units, and hidden storage wardrobes.</p>
-                    </div>
+                <div>
+                    <h3 class="font-serif text-lg font-semibold text-white mb-1">Complete Renovation & Furnishing</h3>
+                    <p class="text-slate-400 text-sm leading-relaxed">We also offer full renovation and furnishing for <span class="text-auraGold font-medium">offices, restaurants, and homes</span> — covering every space, including kitchens, washrooms, bedrooms, and living areas.</p>
                 </div>
             </div>
+
+            <!-- Services Grid (populated by JS from serviceCategories) -->
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6" id="services-grid"></div>
         </div>
     </section>
 
@@ -365,44 +370,41 @@
         </div>
     </section>
 
-    
-<!-- Visual Before / After Transformation Slider -->
-<section id="transformation" class="py-24 border-b border-auraBorder/30">
-    <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div class="text-center mb-12">
-            <span class="text-xs font-semibold uppercase tracking-widest text-auraGold">Execution Quality</span>
-            <h2 class="font-serif text-3xl md:text-4xl font-normal text-white mt-2">Before & After Transformation</h2>
-            <p class="text-slate-400 text-sm mt-2">Drag the slider to see how we turn grey-structure site work into luxury interiors.</p>
-        </div>
-
-        <div class="relative h-[400px] sm:h-[500px] rounded-2xl overflow-hidden border border-auraBorder shadow-2xl select-none touch-none" id="ba-container">
-            <!-- After Image (Background) -->
-            <img src="image_3.jpeg" alt="Finished Modular Kitchen" class="absolute inset-0 w-full h-full object-cover">
-            
-            <!-- FIXED: Responsive positioning & smaller text on mobile -->
-            <span class="absolute top-3 right-3 sm:top-4 sm:right-4 z-20 bg-auraDark/85 backdrop-blur-md text-auraGold px-2.5 py-1 sm:px-3 sm:py-1 rounded-full text-[10px] sm:text-xs font-semibold border border-auraGold/30 uppercase tracking-wider sm:tracking-widest pointer-events-none">
-                Completed Finish
-            </span>
-
-            <!-- Before Image (Overlay) -->
-            <div class="absolute inset-y-0 left-0 w-1/2 overflow-hidden z-10" id="ba-before-wrapper">
-                <img src="raw_construction.jpeg" alt="Construction Site Kitchen" class="absolute inset-y-0 left-0 h-full max-w-none object-cover" id="ba-before-img">
-                
-                <!-- FIXED: Responsive positioning & smaller text on mobile -->
-                <span class="absolute top-3 left-3 sm:top-4 sm:left-4 bg-auraDark/85 backdrop-blur-md text-slate-300 px-2.5 py-1 sm:px-3 sm:py-1 rounded-full text-[10px] sm:text-xs font-semibold border border-auraBorder uppercase tracking-wider sm:tracking-widest pointer-events-none whitespace-nowrap">
-                    Raw Construction
-                </span>
+    <!-- Visual Before / After Transformation Slider -->
+    <section id="transformation" class="py-24 border-b border-auraBorder/30">
+        <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-12">
+                <span class="text-xs font-semibold uppercase tracking-widest text-auraGold">Execution Quality</span>
+                <h2 class="font-serif text-3xl md:text-4xl font-normal text-white mt-2">Before & After Transformation</h2>
+                <p class="text-slate-400 text-sm mt-2">Drag the slider to see how we turn grey-structure site work into luxury interiors.</p>
             </div>
 
-            <!-- Handle / Divider -->
-            <div class="absolute inset-y-0 w-1 bg-auraGold cursor-ew-resize flex items-center justify-center shadow-2xl z-30" id="ba-handle" style="left: 50%;">
-                <div class="w-8 h-8 rounded-full bg-auraGold text-auraDark flex items-center justify-center shadow-lg border border-white">
-                    <i data-lucide="chevrons-left-right" class="w-4 h-4"></i>
+            <div class="relative h-[400px] sm:h-[500px] rounded-2xl overflow-hidden border border-auraBorder shadow-2xl select-none touch-none" id="ba-container">
+                <!-- After Image (Background) -->
+                <img src="image_3.jpeg" alt="Finished Modular Kitchen" class="absolute inset-0 w-full h-full object-cover">
+                
+                <span class="absolute top-3 right-3 sm:top-4 sm:right-4 z-20 bg-auraDark/85 backdrop-blur-md text-auraGold px-2.5 py-1 sm:px-3 sm:py-1 rounded-full text-[10px] sm:text-xs font-semibold border border-auraGold/30 uppercase tracking-wider sm:tracking-widest pointer-events-none">
+                    Completed Finish
+                </span>
+
+                <!-- Before Image (Overlay) -->
+                <div class="absolute inset-y-0 left-0 w-1/2 overflow-hidden z-10" id="ba-before-wrapper">
+                    <img src="raw_construction.jpeg" alt="Construction Site Kitchen" class="absolute inset-y-0 left-0 h-full max-w-none object-cover" id="ba-before-img">
+                    
+                    <span class="absolute top-3 left-3 sm:top-4 sm:left-4 bg-auraDark/85 backdrop-blur-md text-slate-300 px-2.5 py-1 sm:px-3 sm:py-1 rounded-full text-[10px] sm:text-xs font-semibold border border-auraBorder uppercase tracking-wider sm:tracking-widest pointer-events-none whitespace-nowrap">
+                        Raw Construction
+                    </span>
+                </div>
+
+                <!-- Handle / Divider -->
+                <div class="absolute inset-y-0 w-1 bg-auraGold cursor-ew-resize flex items-center justify-center shadow-2xl z-30" id="ba-handle" style="left: 50%;">
+                    <div class="w-8 h-8 rounded-full bg-auraGold text-auraDark flex items-center justify-center shadow-lg border border-white">
+                        <i data-lucide="chevrons-left-right" class="w-4 h-4"></i>
+                    </div>
                 </div>
             </div>
         </div>
-    </div>
-</section>
+    </section>
 
     <!-- Why Choose Us -->
     <section id="why-us" class="py-24 bg-auraCream text-auraDark border-b border-auraBorder/30">
@@ -668,11 +670,272 @@
 
     <!-- JavaScript Core Logic -->
     <script>
-        // Lucide Icons
-        lucide.createIcons();
-
         // Footer Dynamic Year
         document.getElementById('year').textContent = new Date().getFullYear();
+
+        // Service Categories with customized images and detailed 3-4 line descriptions
+        const serviceCategories = [
+            {
+                id: 'flooring', 
+                icon: 'grid-3x3', 
+                title: 'Flooring',
+                cover: 'flooring.jpeg',
+                blurb: 'Transform your spaces with durable, elegant, and high-performance flooring options designed for modern living. Whether for high-traffic commercial environments or cozy residential interiors, our flooring solutions combine water resistance, easy maintenance, and long-lasting quality.',
+                types: [
+                    { 
+                        name: 'Vinyl Flooring', 
+                        desc: 'Versatile, highly resilient, and water-resistant flooring that mimics natural textures effortlessly. Perfect for kitchens, bathrooms, and busy commercial spaces requiring seamless cleanups and low maintenance.',
+                        img: 'vinyl_flooring.jpeg'
+                    },
+                    { 
+                        name: 'Wooden Flooring', 
+                        desc: 'Classic hardwood and engineered wood options that bring warmth, natural grain, and timeless sophistication to any room. Adds long-term structural value and creates an inviting luxury ambience.',
+                        img: 'wooden_flooring.jpg'
+                    },
+                    { 
+                        name: 'SPC Flooring', 
+                        desc: 'Stone Plastic Composite flooring engineered for extreme stability, complete waterproof protection, and high impact resistance. Ideal for heavy foot-traffic areas prone to temperature changes.',
+                        img: 'spc_flooring.jpg'
+                    }
+                ]
+            },
+            {
+                id: 'panels', 
+                icon: 'layers', 
+                title: 'Panels',
+                cover: 'panels.jpeg',
+                blurb: 'Upgrade interior and exterior walls with contemporary architectural panels that deliver striking visual depth and acoustic efficiency. Engineered for quick installation, these panels protect underlying surfaces while creating a modern feature wall.',
+                types: [
+                    { 
+                        name: 'WPC Panels', 
+                        desc: 'Wood-Plastic Composite wall panels offering weatherproof, termite-proof, and sleek fluted aesthetics. Excellent for adding natural wood-look vertical lines both indoors and outdoors.',
+                        img: 'wpc_panels.jpeg'
+                    },
+                    { 
+                        name: 'PVC Panels', 
+                        desc: 'Lightweight, moisture-resistant decorative wall panels designed for quick wall cladding and effortless upkeep. Prevents wall dampness while providing a smooth, high-finish surface.',
+                        img: 'pvc_panel.jpeg'
+                    }
+                ]
+            },
+            {
+                id: 'blinds', 
+                icon: 'blinds', 
+                title: 'Blinds',
+                cover: 'blinds.jpeg',
+                blurb: 'Take full control over natural sunlight, thermal efficiency, and interior privacy with engineered window blinds. Built from high-grade fabrics, timber, and aluminum to complement both residential and executive office decor.',
+                types: [
+                    { 
+                        name: 'Mini Blind', 
+                        desc: 'Sleek, lightweight aluminum slats designed for tight spaces and precise light filtration. A durable, budget-friendly window treatment suitable for home offices and commercial spaces.',
+                        img: 'mini_blinds.jpeg'
+                    },
+                    { 
+                        name: 'Vertical Blind', 
+                        desc: 'Ideal for large patio doors and floor-to-ceiling windows, offering effortless side-to-side light control. Prevents dust accumulation while providing smooth rotation and clean vertical lines.',
+                        img: 'vertical_blinds.jpeg'
+                    },
+                    { 
+                        name: 'Wooden Blind', 
+                        desc: 'Rich horizontal timber slats that introduce organic warmth and classic luxury into room interiors. Highly durable and treated to maintain structural integrity under sunlight.',
+                        img: 'wooden_blinds.jpeg'
+                    },
+                    { 
+                        name: 'Zebra Blind', 
+                        desc: 'Modern dual-layer window coverings featuring alternating sheer and opaque fabric bands. Effortlessly switch between complete sun diffusion and open views with a simple pull.',
+                        img: 'zebra_blinds.jpeg'
+                    },
+                    { 
+                        name: 'Chic Bamboo Blind', 
+                        desc: 'Handcrafted natural bamboo weaves that gently filter light to create a relaxed, earthy atmosphere. Adds organic texture and tropical eco-friendly charm to any room.',
+                        img: 'bamboo_blinds.jpeg'
+                    },
+                    { 
+                        name: 'Roller Blind', 
+                        desc: 'Minimalist, single-fabric shades that roll smoothly into a compact top casing. Available in blackout and translucent materials for maximum thermal efficiency and light control.',
+                        img: 'roller_blinds.jpeg'
+                    }
+                ]
+            },
+            {
+                id: 'wallpapers', 
+                icon: 'image', 
+                title: 'Wallpapers',
+                cover: 'wallpapers.jpeg',
+                blurb: 'Revitalize ordinary walls with dynamic paper and vinyl wall coverings featuring high-definition prints and expressive textures. Engineered for easy application, long color fastness, and effortless stain resistance.',
+                types: [
+                    { 
+                        name: '3D Design Wallpapers', 
+                        desc: 'Eye-catching dimensional wallpaper patterns that create realistic optical depth on flat surfaces. Adds an engaging geometric or architectural focal point to living rooms and feature walls.',
+                        img: '3D_wallpapers.jpeg'
+                    },
+                    { 
+                        name: 'Texture Wallpapers', 
+                        desc: 'Tactile surface finishes featuring fabric, linen, and stone textures for subtle, sophisticated wall depth. Conceals minor wall imperfections while providing a rich, touchable feel.',
+                        img: 'texture_wallpapers.jpeg'
+                    },
+                    { 
+                        name: 'Marble Design Wallpapers', 
+                        desc: 'Elegant marble veining patterns printed in high resolution to deliver high-end luxury without the weight of stone. Ideal for creating opulent feature backdrops in bedrooms and lobbies.',
+                        img: 'marble_wallpapers.jpeg'
+                    },
+                    { 
+                        name: 'Plain Wallpapers', 
+                        desc: 'Seamless, solid-color wall coverings offering refined, uniform tones across large spaces. Perfect for clean, modern aesthetic themes where subtle wall consistency is preferred.',
+                        img: 'plain_wallpapers.jpeg'
+                    }
+                ],
+                note: 'Plus many more wallpaper designs and custom patterns available on request.'
+            },
+            {
+                id: 'frenchwall', 
+                icon: 'frame', 
+                title: 'French Wall',
+                cover: 'french_wall.jpeg',
+                blurb: 'Classic European architectural wall detailing that adds instant neoclassic charm, structural symmetry, and refined elegance to plain walls. Crafted with high-density materials to withstand impacts while holding sharp paint finishes.',
+                types: [
+                    { 
+                        name: 'Moulding Gola', 
+                        desc: 'Precision-cut wall moldings and wainscoting trims designed to create geometric wall paneling. Defines room borders, covers transitions, and creates bespoke French architectural frames.',
+                        img: 'moulding_wall.jpeg'
+                    }
+                ]
+            },
+            {
+                id: 'ceiling', 
+                icon: 'panel-top', 
+                title: 'False Ceilings',
+                cover: 'false_ceiling.jpeg',
+                blurb: 'Architectural ceiling suspensions designed to conceal wiring, optimize acoustics, and allow for ambient recessed lighting setups. Enhances thermal insulation while giving overhead spaces a clean, modern aesthetic finish.',
+                types: [
+                    { 
+                        name: 'Gypsum Ceilings 2x2', 
+                        desc: 'Grid-based modular ceiling tiles offering fire resistance and convenient overhead maintenance access. Highly popular in modern offices, retail outlets, and commercial facilities.',
+                        img: 'gypsum_ceiling_2x2.jpeg'
+                    },
+                    { 
+                        name: 'Gypsum Ceilings 8x4', 
+                        desc: 'Large seamless gypsum board sheets ideal for crafting custom multi-level residential cove lighting ceilings. Provides smooth, joint-free overhead surfaces ready for paint finishes.',
+                        img: 'gypsum_ceiling_8x4.jpeg'
+                    },
+                    { 
+                        name: 'PVC Ceilings 2x2', 
+                        desc: 'Waterproof, lightweight grid tiles engineered specifically for humid zones and easy routine washdowns. Prevents moisture damage, mold growth, and sagging over long periods.',
+                        img: 'pvc_ceiling_2x2.jpeg'
+                    },
+                    { 
+                        name: 'POP Ceiling', 
+                        desc: 'Plaster of Paris ceiling designs offering complete artistic freedom for intricate carvings and curves. Ideal for custom residential dining and living room centerpieces with recessed LEDs.',
+                        img: 'pop_ceiling.jpeg'
+                    },
+                    { 
+                        name: 'Wooden Ceiling', 
+                        desc: 'Warm timber ceiling planks and beams that bring rich natural textures overhead. Creates cozy, high-end architectural accents for executive suites and luxury residential spaces.',
+                        img: 'wooden_ceiling.jpeg'
+                    },
+                    { 
+                        name: 'Dumpa Ceiling', 
+                        desc: 'Durable aluminum strip ceilings featuring sound-absorbing acoustic perforation options. Excellent for high-traffic corridors, airports, and modern industrial interior layouts.',
+                        img: 'dampa_ceiling.jpeg'
+                    }
+                ]
+            },
+            {
+                id: 'mediawall', 
+                icon: 'tv', 
+                title: 'Media Walls',
+                cover: 'media_walls.jpeg',
+                blurb: 'Bespoke media center structures integrating TV mounting, hidden cable management, ambient backlighting, and storage display units into one sleek feature wall. Designed to anchor living rooms and home theaters with contemporary flair.',
+                types: [
+                    { 
+                        name: 'Custom Media Wall Designs', 
+                        desc: 'Tailored architectural feature walls designed with built-in LED channels, floating shelving, and custom cabinetry for seamless modern entertainment setups.',
+                        img: 'media_walls.jpeg'
+                    }
+                ]
+            },
+            {
+                id: 'wallsheet', 
+                icon: 'square', 
+                title: 'Walls Sheet (9.5x4)',
+                cover: 'wall_sheet.jpeg',
+                blurb: 'Large-format 9.5x4 ft decorative wall cladding sheets offering rapid installation with minimal seam lines. Waterproof, scratch-resistant, and ideal for quick structural wall makeovers without heavy construction work.',
+                types: [
+                    { 
+                        name: 'UV Marble Sheet', 
+                        desc: 'High-gloss PVC marble substitute sheets with UV-cured protective coating for realistic stone shine. Highly stain-resistant and perfect for luxury accent walls, TV backdrops, and bath surrounds.',
+                        img: 'uv_marble_sheet.jpeg'
+                    },
+                    { 
+                        name: 'UV Stickers Sheet', 
+                        desc: 'Flexible, self-adhesive wall coverings coated with vibrant UV print treatments. Delivers water-resistant decorative graphics and quick visual upgrades directly onto smooth wall surfaces.',
+                        img: 'uv_sticker_sheet.jpeg'
+                    }
+                ]
+            }
+        ];
+
+        // Render Services Grid
+        const servicesGrid = document.getElementById('services-grid');
+        servicesGrid.innerHTML = serviceCategories.map(cat => `
+            <div class="rounded-2xl bg-auraCard border border-auraBorder hover:border-auraGold/40 transition-all hover:-translate-y-1 duration-300 group overflow-hidden cursor-pointer" onclick="openServiceModal('${cat.id}')">
+                <div class="relative h-48 overflow-hidden">
+                    <img src="${cat.cover}" alt="${cat.title}" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+                    <div class="absolute inset-0 bg-gradient-to-t from-auraCard via-auraCard/10 to-transparent"></div>
+                    <div class="absolute bottom-3 left-3 w-12 h-12 rounded-xl bg-auraGold/90 text-auraDark flex items-center justify-center shadow-lg">
+                        <i data-lucide="${cat.icon}" class="w-6 h-6"></i>
+                    </div>
+                    <div class="absolute bottom-3 right-3 w-8 h-8 rounded-full bg-auraDark/70 text-auraGold flex items-center justify-center border border-auraGold/40">
+                        <i data-lucide="plus" class="w-4 h-4"></i>
+                    </div>
+                </div>
+                <div class="p-6 pt-5">
+                    <h3 class="font-serif text-lg font-semibold text-white mb-2">${cat.title}</h3>
+                    <p class="text-slate-400 text-xs leading-relaxed mb-3 line-clamp-3">${cat.blurb}</p>
+                    <span class="text-auraGold text-[10px] font-semibold uppercase tracking-widest">${cat.types.length} Type${cat.types.length > 1 ? 's' : ''} — View Details</span>
+                </div>
+            </div>
+        `).join('');
+        lucide.createIcons();
+
+        // Service Modal Functions
+        function openServiceModal(id) {
+            const cat = serviceCategories.find(c => c.id === id);
+            if (!cat) return;
+
+            document.getElementById('service-modal-cover').src = cat.cover;
+            document.getElementById('service-modal-cover').alt = cat.title;
+            document.getElementById('service-modal-eyebrow').textContent = 'Service';
+            document.getElementById('service-modal-title').textContent = cat.title;
+            document.getElementById('service-modal-blurb').textContent = cat.blurb;
+            document.getElementById('service-modal-note').textContent = cat.note || '';
+
+            document.getElementById('service-modal-types').innerHTML = cat.types.map(t => `
+                <div class="rounded-xl bg-auraCardHover border border-auraBorder overflow-hidden flex flex-col justify-between">
+                    <div>
+                        <div class="h-36 overflow-hidden">
+                            <img src="${t.img}" alt="${t.name}" class="w-full h-full object-cover">
+                        </div>
+                        <div class="p-4">
+                            <h4 class="font-serif text-sm font-semibold text-white mb-1">${t.name}</h4>
+                            <p class="text-slate-400 text-xs leading-relaxed">${t.desc}</p>
+                        </div>
+                    </div>
+                </div>
+            `).join('');
+
+            const msg = encodeURIComponent(`Hello Royal Aura Interior, I would like more details about your ${cat.title} service.`);
+            document.getElementById('service-modal-whatsapp').href = `https://wa.me/923396192130?text=${msg}`;
+
+            document.getElementById('service-modal').classList.remove('hidden');
+            document.body.style.overflow = 'hidden';
+            lucide.createIcons();
+        }
+
+        function closeServiceModal() {
+            document.getElementById('service-modal').classList.add('hidden');
+            document.body.style.overflow = '';
+        }
 
         // Lightbox Functions
         function openLightbox(src, title, sub) {
