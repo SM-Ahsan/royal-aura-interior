@@ -580,6 +580,50 @@
         </div>
     </section>
 
+    <!-- Rate Our Work Section -->
+    <section id="rate-us" class="py-24 border-b border-auraBorder/30 bg-auraCard/20">
+        <div class="max-w-2xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-10">
+                <span class="text-xs font-semibold uppercase tracking-widest text-auraGold section-label">Client Feedback</span>
+                <h2 class="font-serif text-3xl md:text-4xl font-normal text-white mt-3">Rate Our Work</h2>
+                <p class="text-slate-400 text-sm mt-3">Worked with us before? Let us know how we did — it helps us improve and helps other clients decide.</p>
+            </div>
+
+            <div class="p-8 sm:p-10 rounded-2xl bg-auraCard border border-auraBorder shadow-2xl">
+                <label class="block text-xs font-semibold text-slate-300 uppercase tracking-wider mb-4 text-center">Your Rating</label>
+                <div id="star-rating" class="flex items-center justify-center gap-2 mb-8">
+                    <button type="button" class="star-btn text-slate-600 hover:scale-110 transition-transform" data-value="1"><i data-lucide="star" class="w-9 h-9 pointer-events-none"></i></button>
+                    <button type="button" class="star-btn text-slate-600 hover:scale-110 transition-transform" data-value="2"><i data-lucide="star" class="w-9 h-9 pointer-events-none"></i></button>
+                    <button type="button" class="star-btn text-slate-600 hover:scale-110 transition-transform" data-value="3"><i data-lucide="star" class="w-9 h-9 pointer-events-none"></i></button>
+                    <button type="button" class="star-btn text-slate-600 hover:scale-110 transition-transform" data-value="4"><i data-lucide="star" class="w-9 h-9 pointer-events-none"></i></button>
+                    <button type="button" class="star-btn text-slate-600 hover:scale-110 transition-transform" data-value="5"><i data-lucide="star" class="w-9 h-9 pointer-events-none"></i></button>
+                </div>
+
+                <div class="mb-6">
+                    <label for="rating-name" class="block text-xs font-semibold text-slate-300 uppercase tracking-wider mb-3">Your Name (Optional)</label>
+                    <input type="text" id="rating-name" placeholder="e.g. Ahmed Khan" class="w-full bg-auraDark border border-auraBorder rounded-xl p-3.5 text-slate-200 focus:outline-none focus:border-auraGold text-sm placeholder:text-slate-600">
+                </div>
+
+                <div class="mb-8">
+                    <label for="rating-comment" class="block text-xs font-semibold text-slate-300 uppercase tracking-wider mb-3">Your Feedback (Optional)</label>
+                    <textarea id="rating-comment" rows="4" placeholder="Tell us about your experience with Royal Aura Interior..." class="w-full bg-auraDark border border-auraBorder rounded-xl p-3.5 text-slate-200 focus:outline-none focus:border-auraGold text-sm placeholder:text-slate-600 resize-none"></textarea>
+                </div>
+
+                <div class="flex flex-col sm:flex-row gap-4">
+                    <button onclick="submitRatingWhatsapp()" class="flex-1 px-6 py-3.5 rounded-xl bg-auraGold text-auraDark font-bold text-center hover:bg-auraGoldHover transition-all text-xs uppercase tracking-wider flex items-center justify-center space-x-2">
+                        <i data-lucide="message-circle" class="w-4 h-4"></i>
+                        <span>Send via WhatsApp</span>
+                    </button>
+                    <button onclick="submitRatingEmail()" class="flex-1 px-6 py-3.5 rounded-xl bg-auraCardHover border border-auraBorder text-slate-200 font-semibold text-center hover:border-auraGold/50 transition-all text-xs uppercase tracking-wider flex items-center justify-center space-x-2">
+                        <i data-lucide="mail" class="w-4 h-4 text-auraGold"></i>
+                        <span>Send via Email</span>
+                    </button>
+                </div>
+                <p id="rating-status" class="text-center text-xs text-auraGold mt-4 hidden">Please select a star rating first.</p>
+            </div>
+        </div>
+    </section>
+
     <!-- Dedicated Contact Info Section -->
     <section id="contact-info" class="py-24 border-b border-auraBorder/30">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -588,7 +632,7 @@
                 <h2 class="font-serif text-3xl md:text-4xl font-normal text-white mt-3">Direct Contact Information</h2>
             </div>
 
-            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
                 <!-- Contact Card 1: Phone -->
                 <a href="tel:+923396192130" class="p-8 rounded-2xl bg-auraCard border border-auraBorder hover:border-auraGold/50 transition-all text-center group">
                     <div class="w-14 h-14 rounded-full bg-auraGold/10 text-auraGold flex items-center justify-center mx-auto mb-4 group-hover:scale-110 transition-transform">
@@ -609,7 +653,17 @@
                     <span class="text-emerald-400 font-semibold text-base block font-mono">+92 339 6192130</span>
                 </a>
 
-                <!-- Contact Card 3: Consultation -->
+                <!-- Contact Card 3: Email -->
+                <a href="mailto:royalauranterior@gmail.com" class="p-8 rounded-2xl bg-auraCard border border-auraBorder hover:border-auraGold/50 transition-all text-center group">
+                    <div class="w-14 h-14 rounded-full bg-auraGold/10 text-auraGold flex items-center justify-center mx-auto mb-4 group-hover:scale-110 transition-transform">
+                        <i data-lucide="mail" class="w-6 h-6"></i>
+                    </div>
+                    <h3 class="font-serif text-lg font-semibold text-white mb-2">Email Us</h3>
+                    <p class="text-slate-400 text-xs mb-4">For detailed queries, quotations, or file attachments</p>
+                    <span class="text-auraGold font-semibold text-sm block break-all">royalauranterior@gmail.com</span>
+                </a>
+
+                <!-- Contact Card 4: Consultation -->
                 <div class="p-8 rounded-2xl bg-auraCard border border-auraBorder text-center">
                     <div class="w-14 h-14 rounded-full bg-auraGold/10 text-auraGold flex items-center justify-center mx-auto mb-4">
                         <i data-lucide="map-pin" class="w-6 h-6"></i>
@@ -642,6 +696,7 @@
                         <li><a href="#process" class="hover:text-auraGold transition-colors">Our Process</a></li>
                         <li><a href="#calculator" class="hover:text-auraGold transition-colors">Cost Calculator</a></li>
                         <li><a href="#faq" class="hover:text-auraGold transition-colors">FAQs</a></li>
+                        <li><a href="#rate-us" class="hover:text-auraGold transition-colors">Rate Our Work</a></li>
                     </ul>
                 </div>
                 <div>
@@ -654,6 +709,10 @@
                         <a href="https://wa.me/923396192130" target="_blank" class="px-5 py-2.5 rounded-full bg-auraGold text-auraDark font-bold text-xs uppercase tracking-wider hover:bg-auraGoldHover transition-all flex items-center justify-center space-x-2 w-fit">
                             <i data-lucide="message-circle" class="w-4 h-4"></i>
                             <span>WhatsApp Us</span>
+                        </a>
+                        <a href="mailto:royalauranterior@gmail.com" class="px-5 py-2.5 rounded-full border border-auraBorder text-slate-300 font-semibold text-xs uppercase tracking-wider hover:border-auraGold transition-all flex items-center justify-center space-x-2 w-fit">
+                            <i data-lucide="mail" class="w-4 h-4 text-auraGold"></i>
+                            <span>royalauranterior@gmail.com</span>
                         </a>
                     </div>
                 </div>
@@ -670,6 +729,17 @@
 
     <!-- JavaScript Core Logic -->
     <script>
+        // Defensive wrapper: if the Lucide icon CDN is slow/blocked/unavailable,
+        // this must not throw and halt the rest of the page's JS (calculator,
+        // slider, filters, rating widget, etc.) below it.
+        function safeCreateIcons() {
+            try {
+                if (window.lucide) window.lucide.createIcons();
+            } catch (e) {
+                console.warn('Icon rendering skipped:', e);
+            }
+        }
+
         // Footer Dynamic Year
         document.getElementById('year').textContent = new Date().getFullYear();
 
@@ -896,7 +966,7 @@
                 </div>
             </div>
         `).join('');
-        lucide.createIcons();
+        safeCreateIcons();
 
         // Service Modal Functions
         function openServiceModal(id) {
@@ -929,7 +999,7 @@
 
             document.getElementById('service-modal').classList.remove('hidden');
             document.body.style.overflow = 'hidden';
-            lucide.createIcons();
+            safeCreateIcons();
         }
 
         function closeServiceModal() {
@@ -971,6 +1041,62 @@
             const cost = calcResult.textContent;
             const msg = encodeURIComponent(`Hello Royal Aura Interior, I checked your online calculator:\n- Space Area: ${sqft} sq ft\n- Estimated Budget: ${cost}\nI would like to schedule a site consultation.`);
             window.open(`https://wa.me/923396192130?text=${msg}`, '_blank');
+        }
+
+        // Star Rating Widget
+        let selectedRating = 0;
+        const starBtns = document.querySelectorAll('.star-btn');
+        const ratingStatus = document.getElementById('rating-status');
+
+        function paintStars(value) {
+            starBtns.forEach(btn => {
+                const starValue = parseInt(btn.getAttribute('data-value'));
+                if (starValue <= value) {
+                    btn.classList.remove('text-slate-600');
+                    btn.classList.add('text-auraGold');
+                } else {
+                    btn.classList.remove('text-auraGold');
+                    btn.classList.add('text-slate-600');
+                }
+            });
+        }
+
+        starBtns.forEach(btn => {
+            btn.addEventListener('click', () => {
+                selectedRating = parseInt(btn.getAttribute('data-value'));
+                paintStars(selectedRating);
+                ratingStatus.classList.add('hidden');
+            });
+            btn.addEventListener('mouseenter', () => paintStars(parseInt(btn.getAttribute('data-value'))));
+        });
+        document.getElementById('star-rating').addEventListener('mouseleave', () => paintStars(selectedRating));
+
+        function buildRatingMessage() {
+            const name = document.getElementById('rating-name').value.trim() || 'A client';
+            const comment = document.getElementById('rating-comment').value.trim();
+            const stars = '★'.repeat(selectedRating) + '☆'.repeat(5 - selectedRating);
+            let msg = `Rating for Royal Aura Interior\nFrom: ${name}\nRating: ${stars} (${selectedRating}/5)`;
+            if (comment) msg += `\nFeedback: ${comment}`;
+            return msg;
+        }
+
+        function submitRatingWhatsapp() {
+            if (selectedRating === 0) {
+                ratingStatus.classList.remove('hidden');
+                return;
+            }
+            const msg = encodeURIComponent(buildRatingMessage());
+            window.open(`https://wa.me/923396192130?text=${msg}`, '_blank');
+        }
+
+        function submitRatingEmail() {
+            if (selectedRating === 0) {
+                ratingStatus.classList.remove('hidden');
+                return;
+            }
+            const subject = encodeURIComponent('My Rating for Royal Aura Interior');
+            const body = encodeURIComponent(buildRatingMessage());
+            window.location.href = `mailto:royalauranterior@gmail.com?subject=${subject}&body=${body}`;
         }
 
         // Portfolio Category Filter
